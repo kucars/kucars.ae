@@ -1,67 +1,1031 @@
 patents:
-  - title: Novel Soft Gripper with Neuromorphic Vision based Tactile Sensing
-    authors: Rajkumar Muthusamy, Omar Faris, Irfan Hussain, Yahya Hashem Zweiri, Dongming Gan, Lakmal Seneviratne
-    status: Submitted for filing
-    year: 2020
-    reference: KU file no. 2020-027
-  - title: A novel multi-purpose vision based system for high-precision industrial robotic machining
-    authors: Abdulla Ayyad, Rajkumar Muthusamy, Mohamad Abdul Mouti Halwani, Yahya Zweiri, Dongming Gan, Lakmal Seneviratne, Andre Dewald Swart
-    status: Submitted for filing
-    year: 2020
-    reference: KU file no. 2020-034
-  - title: A novel robot finger with an integrated event-based camera for finger-tip tactile sensing
-    authors: Rajkumar Muthusamy, Huda Alyammahi, Umer Shah, Yahya Zweiri, Lakmal Seneviratne, Dongming Gan
-    status: Submitted for filing
-    year: 2020
-    reference: KU file no. 2020-031
-  - title: Reconfigurable Walking Robot
-    authors: Bashar El-Khasawneh, Abdur Rosyid, Cesare Stefanini
-    status: U.S. Provisional Application
-    year: 2021
-    reference: KU2020-055-01
+- title: Wearable device using vision-based tactile sensors to detect object firmness
+  authors: Mashood Mohammad Mohsan, Basma Bashir Mohamed Hasanen, Irfan Hussain, Naoufel Werghi, Lakmal Seneviratne, Taimur Hassan
+  status: U.S. application published
+  year: 2026
+  reference: US20260099918A1
+  link: https://patents.google.com/patent/US20260099918A1/en
+- title: Concentric tube robots with improved stability for minimally invasive surgery
+  authors: Cesare Stefanini, Hessa Al Falahi, Federico Renda
+  status: U.S. patent granted
+  year: 2025
+  reference: US12419704B2
+  link: https://patents.google.com/patent/US12419704B2/en
+- title: Robotic manipulator with camera and tactile sensing
+  authors: Rajkumar Muthusamy, Huda Alyammahi, Muhammad Umer Hameed Shah, Omar Fuad Faris, Irfan Hussain, Yahya Hashem Zweiri, Dongming Gan, Lakmal Seneviratne
+  status: U.S. patent granted
+  year: 2025
+  reference: US12280495B2
+  link: https://patents.google.com/patent/US12280495B2/en
+- title: Infinite-rotation infinite-stiffness variable stiffness actuator (IRISVSA) with application for compliant supernumerary robotic limb
+  authors: Mohammed Ismail Awad, Mohammed Ahmed Ramadan, Basma Bashir Mohamed Hasanen, Irfan Hussain, Lakmal Seneviratne
+  status: U.S. patent granted
+  year: 2024
+  reference: US12128553B2
+  link: https://patents.google.com/patent/US12128553B2/en
+- title: Hybrid aquatic unmanned aerial and submersible vehicle
+  authors: Yahya Hashem Zweiri, Yahya Taha Al-Majali
+  status: U.S. patent granted
+  year: 2024
+  reference: US12037095B2
+  link: https://patents.google.com/patent/US12037095B2/en
+resources:
+- group: Autonomy software
+  title: AVLite
+  description: Open-source stack for decision-making, perception and planning in autonomous vehicles.
+  link: https://github.com/AV-Lab/avlite
+- group: Autonomy software
+  title: ORBit
+  description: Real-time risk assessment and mitigation for autonomous vehicles.
+- group: Autonomy software
+  title: Pigeon
+  description: Cloud coordination, data management and digital-twin integration for distributed autonomous systems.
+- group: Research software
+  title: SoRoSim
+  description: MATLAB toolbox for soft, rigid and hybrid robots.
+  link: https://github.com/GVSRobotics/SoRoSim
+- group: Research software
+  title: iDCOL
+  description: Differentiable collision detection, built to work with SoRoSim.
+  link: https://github.com/GVSRobotics/iDCOL
+- group: Research software
+  title: SAMConvFormer+LLM
+  description: Dense agricultural crop segmentation, analysis and interpretation.
+  link: https://github.com/Owais-CodeHub/SAMConvFormer-LLM
+- group: Research software
+  title: AquaChat++
+  description: LLM-assisted multi-ROV inspection for aquaculture net pens.
+  link: https://doi.org/10.1016/j.oceaneng.2025.123223
+- group: Research software
+  title: CT-Insight VLM
+  description: Vision-language research tool for lung CT analysis.
+  link: https://doi.org/10.1109/TRPMS.2026.3734275
+- group: Datasets
+  title: EMT
+  description: 'Emirates multi-task driving dataset: 30,000+ frames and 570,000 boxes on Gulf roads.'
+  link: https://github.com/AV-Lab/emt-dataset
+- group: Datasets
+  title: HBID24K
+  description: 24,318 annotated Houbara and intruder camera-trap images across 21 classes.
+  link: https://doi.org/10.6084/m9.figshare.28202888.v1
+- group: Datasets
+  title: AgriVision
+  description: Robotic vision benchmark in densely fruited blueberry crops, with Silal.
+  link: https://doi.org/10.6084/m9.figshare.29222462
+- group: Datasets
+  title: E-POSE
+  description: Event-camera dataset for 6D object pose estimation, with 306 sequences.
+  link: https://www.nature.com/articles/s41597-025-04536-5
+- group: Datasets
+  title: FishDet-M
+  description: Underwater fish detection benchmark spanning 13 datasets and 28 models.
+  link: https://github.com/LyesSaadSaoud/FishDet-M
+- group: Hardware demonstrators
+  title: Wearable thumb device
+  description: Fruit firmness sensing; the platform behind TouchRIPE.
+  link: https://doi.org/10.1016/j.compag.2025.110593
+- group: Hardware demonstrators
+  title: Soft SixthFinger
+  description: Tactile-enabled supernumerary finger for stroke survivors. Presented at RoboSoft 2025.
+- group: Hardware demonstrators
+  title: Trident
+  description: Soft appendage that both swims and grasps underwater.
+- group: Hardware demonstrators
+  title: ZodiAq
+  description: Soft underwater drone with twelve rotating appendages.
+  link: https://doi.org/10.1089/soro.2024.0036
+- group: Hardware demonstrators
+  title: Flex-2P6D strain sensor
+  description: Flexible sensor measuring full 6D strain along a soft body.
+  link: https://doi.org/10.1089/soro.2024.0017
 publications:
-  - citation: >-
-      F. Renda, A. Mathew and D. F. Talegon, "Dynamics and Control of Soft Robots With Implicit Strain Parametrization," IEEE Robotics and Automation Letters, vol. 9, no. 3, pp. 2782-2789, March 2024.
-    doi: https://doi.org/10.1109/LRA.2024.3360813
-    theme: Theme 3
-    status: Published
-  - citation: >-
-      P. Pustina, C. D. Santina, F. Boyer, A. De Luca and F. Renda, "Input Decoupling of Lagrangian Systems via Coordinate Transformation," IEEE Transactions on Robotics, 2024.
-    doi: https://doi.org/10.1109/TRO.2024.3370089
-    theme: Theme 3
-    status: Published
-  - citation: >-
-      Z. Chen et al., "Data-Driven Methods Applied to Soft Robot Modeling and Control: A Review," IEEE Transactions on Automation Science and Engineering, 2024.
-    doi: https://doi.org/10.1109/TASE.2024.3377291
-    theme: Theme 3
-    status: Published
-  - citation: >-
-      Waseem Akram, Taimur Hassan, Hamed Toubar, Muhayyuddin Ahmed, Nikola Miskovic, Lakmal Seneviratne, and Irfan Hussain, "Aquaculture defects recognition via multi-scale semantic segmentation," Expert Systems with Applications 237, 2024.
-    theme: Theme 3
-    status: Published
-  - citation: >-
-      Bakht, A.B. et al., "MuLA-GAN: Multi-level attention GAN for enhanced underwater visibility," Ecological Informatics, 2024.
-    theme: Theme 3
-    status: Published
-  - citation: >-
-      Rehman, M.U. et al., "CN-BSRIQA: Cascaded network-blind super-resolution image quality assessment," Alexandria Engineering Journal, 2024.
-    theme: Theme 3
-    status: Published
-  - citation: >-
-      B. Hasanen, B. Suthar, Y. Zweiri, L. Seneviratne, I. Hussain, "Design of Twisted String Actuated Flexure Joint for Supernumerary Robotic Arm for Bi-manual Tasks," IEEE Sensors, 2024.
-    theme: Theme 4
-    status: Published
-  - citation: >-
-      M. Belal, M. Alsheikh, A. Aljarah, I. Hussain, "Deep Learning Approaches for Enhanced Lower-Limb Exoskeleton Control: A Review," IEEE Access, 2024.
-    theme: Theme 4
-    status: Published
-  - citation: >-
-      B. Suthar, M. Awad, I. Hussain, L. Seneviratne, Y. Zweiri, "Design of Robotic Finger Using Twisted String Actuator with Modular Passive Return Rotational Joints," Mechatronics, 2024.
-    doi: https://doi.org/10.1016/j.mechatronics.2024.103157
-    theme: Theme 4
-    status: Published
-  - citation: >-
-      A. Khan et al., "Tomato Maturity Recognition with Convolutional Transformers," Scientific Reports, 2024.
-    doi: https://doi.org/10.1038/s41598-023-50129-w
-    theme: Theme 4
-    status: Published
+- citation: 'A. Saad, W. Akram and I. Hussain, "AquaChat++: LLM-assisted multi-ROV inspection for aquaculture net pens with integrated battery management and thruster fault tolerance," in Ocean Engineering, 2026.'
+  doi: https://doi.org/10.1016/j.oceaneng.2025.123223
+  year: 2026
+- citation: M. L. Anjum, W. Hussain, U. Mudassar, S. A. H. Bukhari, A. A. Qureshi and I. Hussain, "Large scale analysis of dataset and simulation biases in SLAM research," in Scientific Reports, 2026.
+  doi: https://doi.org/10.1038/s41598-025-32990-z
+  year: 2026
+- citation: 'M. Owais, M. Shafay, T. Hassan, N. Syed, Q. Rustum and I. Hussain, "CT-Insight VLM: Multimodal Vision-Language Framework for Accurate, Explainable, and Label-Efficient Lung CT Analysis," in IEEE Transactions on Radiation and Plasma Medical Sciences, 2026.'
+  doi: https://doi.org/10.1109/TRPMS.2026.3734275
+  year: 2026
+- citation: J. Barreiro-Gomez and N. Masmoudi, "Stochastic Stackelberg differential games modeling crowd-authority interaction dynamics," in Mathematical Models and Methods in Applied Sciences, 2026.
+  doi: https://doi.org/10.1142/S0218202526500016
+  year: 2026
+- citation: A. Infanti, S. Iacoponi, S. Alameri, M. El Hanbaly, M. Tarnini, C. Stefanini, G. De Masi and F. Renda, "Formation Control With Obstacle Avoidance of Underwater Swarms Based on Relative Visual Feedback," in Journal of Field Robotics, 2026.
+  doi: https://doi.org/10.1002/rob.70299
+  year: 2026
+- citation: M. Owais, T. Hassan, N. Afzal, S. H. Khan, D. Velayudhan, I. I. Ganapathi, I. Hussain and N. Werghi, "Meta-Domain Adaptive Framework for Efficient Diagnostic Assessment of Lung Infection Using CT Radiographs," in Scientific Reports, 2026.
+  doi: https://doi.org/10.1038/s41598-026-66897-0
+  year: 2026
+- citation: M. Owais, M. Zubair, T. Hassan, D. Velayudhan, N. Werghi and I. Hussain, "Synergistic fusion of a multilevel visual transformer in CNN for variable-length volumetric radiographic data analysis and content-based retrieval," in Scientific Reports, 2026.
+  doi: https://doi.org/10.1038/s41598-026-53594-1
+  year: 2026
+- citation: 'A. Y. Salik, M. Shafay, M. Owais, S. G. Khawaja, S. Khalid, I. Hussain and T. Hassan, "Hyper-dimensional computing architectures for AI applications: A comprehensive survey of principles, performance, and future prospects," in Results in Engineering, 2026.'
+  doi: https://doi.org/10.1016/j.rineng.2026.109589
+  year: 2026
+- citation: I. Boiko, "Frequency-Domain Analysis of External Signal Propagation Through Sliding Mode Control Systems With Dynamic Actuators," in International Journal of Robust and Nonlinear Control, 2026.
+  doi: https://doi.org/10.1002/rnc.70458
+  year: 2026
+  theme: Theme 2
+- citation: 'M. Ibrahim, M. Rehan, M. Chehadeh, I. Boiko and Y. Zweiri, "Identification and Control of ROV Attitude and Heave: A Compact Approach using Modified Relay Feedback Test," in Mechatronics, 2026.'
+  doi: https://doi.org/10.1016/j.mechatronics.2026.103612
+  year: 2026
+  theme: Theme 2
+- citation: 'F. Boyer, S. Zhang, V. Lebastard, J. Hérault, F. Renda and F. Candelier, "Non-material Poincaré-Cosserat equations: application to slender sliding structures and fluid-structure interactions," in Acta Mechanica, 2026.'
+  doi: https://doi.org/10.1007/s00707-026-04707-4
+  year: 2026
+- citation: A. Saad, D. T. Nguyen, W. Akram, S. Garg and I. Hussain, "Enhancing path-following of underactuated water-cleaning USVs using adaptive MPC," in IEEE Journal of Oceanic Engineering, 2026.
+  doi: https://doi.org/10.1109/JOE.2026.3674014
+  year: 2026
+- citation: 'R. ElTobgui, S. Iacoponi, F. Renda, G. De Masi and J. Dias, "Underwater Robotic Swarms: Lightweight Visual Tracking and Relative Localization Approach," in IEEE Journal of Oceanic Engineering, 2026.'
+  doi: https://doi.org/10.1109/JOE.2026.3678798
+  year: 2026
+- citation: K. Lochan, B. K. Roy, B. Subudhi and I. Hussain, "Second-order Non-singular Terminal Sliding Mode Barrier Function-Based Adaptive Robust Tip Trajectory Tracking of a Two-link Flexible Manipulator," in Systems Science & Control Engineering, 2026.
+  doi: https://doi.org/10.1080/21642583.2026.2671521
+  year: 2026
+- citation: 'A. Khan, S. U. Khan and I. Hussain, "AG-Vision: a dual-module approach for tomato leaf disease diagnosis," in Frontiers in Plant Science, 2026.'
+  doi: https://doi.org/10.3389/fpls.2025.1669077
+  year: 2026
+- citation: M. F. Nasir, M. U. Rehman and I. Hussain, "Vision-language models for zero-shot weed detection and visual reasoning in UAV-based precision agriculture," in Frontiers in Plant Science, 2026.
+  doi: https://doi.org/10.3389/fpls.2025.1735096
+  year: 2026
+- citation: 'R. Singh, M. Kaur, A. M. Gadade and I. Hussain, "YOLOv8-PnP Fusion Architecture for Non-Contact Robotic Pollination: A 6D Pose Estimation Approach for Autonomous Greenhouse Operations," in Frontiers in Plant Science, 2026.'
+  doi: https://doi.org/10.3389/fpls.2026.1771732
+  year: 2026
+  theme: Theme 3
+- citation: 'Salman, M. Ud Din and I. Hussain, "AGRI-BT robot: LLM-driven behaviour trees and VLM perception for intelligent autonomous greenhouse," in Smart Agricultural Technology, 2026.'
+  doi: https://doi.org/10.1016/j.atech.2026.102298
+  year: 2026
+- citation: L. Saad Saoud and I. Hussain, "AI-Powered CoralWatch-Aligned Framework for Coral Health Assessment and Bleaching Detection In Ocean Monitoring Applications," in IEEE Journal of Oceanic Engineering, 2026.
+  doi: https://doi.org/10.1109/JOE.2026.3707995
+  year: 2026
+- citation: 'V. Sudevan, R. Kausar, A. Rashed, S. Javed, H. Karki, G. De Masi and J. Dias, "NeuroVIO: A Hybrid Neural Network Framework for Multimodal Pose Estimation," in IEEE Journal of Oceanic Engineering, 2026.'
+  doi: https://doi.org/10.1109/JOE.2026.3708049
+  year: 2026
+- citation: A. Rehan, M. Chehadeh, I. Boiko and Y. Zweiri, "Optimal Nonparametric Autotuning of PID Controllers in Unmanned Aerial Vehicles Based on Reinforcement Learning and Homogeneity," in IEEE Transactions on Control Systems Technology, vol. 34, no. 5, pp. 2648–2663, 2026.
+  doi: https://doi.org/10.1109/TCST.2026.3713360
+  year: 2026
+- citation: A. Rehan, I. Boiko and Y. Zweiri, "Analysis of Chaotic and Periodic Oscillations in Chua-like Circuit using Locus of a Perturbed Relay System," in Journal of the Franklin Institute, 2026.
+  doi: https://doi.org/10.1016/j.jfranklin.2026.109066
+  year: 2026
+- citation: V. Sudevan, R. Kausar, S. Javed, H. Karki, G. De Masi and J. Dias, "Spiking transformer with learnable threshold mechanism for underwater image dehazing to aid vision-based navigation," in Neuromorphic Computing and Engineering, 2026.
+  doi: https://doi.org/10.1088/2634-4386/ae41e1
+  year: 2026
+- citation: R. Chang, A. Solayman, I. M. Zaid, M. M. Mohsan, R. S. Bhourji, I. Hussain, Y. Zweiri and Y. A. Samad, "Epidermis-Mimetic Graphene Architectures for High-Performance Piezoresistive Sensing in Robotics," in Advanced Composites and Hybrid Materials, 2026.
+  doi: https://doi.org/10.1007/s42114-026-01811-w
+  year: 2026
+- citation: M. Owais, M. Zubair, D. N. Abdul Kareem, S. A. Naseer, M. Alam, M. Ahmad and I. Hussain, "A Comprehensive Review Tracing the Evolution of Volumetric Medical Imaging Analysis from Classic CNNs to Emerging AI-Agents," in Archives of Computational Methods in Engineering, 2026.
+  doi: https://doi.org/10.1007/s11831-026-10738-w
+  year: 2026
+- citation: M. Shafay, D. Velayudhan, M. Owais, T. Hassan, I. Hussain and N. Werghi, "An End-to-End Vision–Language Framework with LLM-Based Reasoning for Decision-Oriented Tomato Leaf Disease Management in Greenhouse Environments," in Computers and Electronics in Agriculture, 2026.
+  doi: https://doi.org/10.1016/j.compag.2026.111692
+  year: 2026
+- citation: V. Vargas-Panesso, N. Quijano, L. F. Giraldo and J. Barreiro-Gomez, "Modeling Strategic Intercommunity Connections in Evolutionary Games," in IEEE Transactions on Cybernetics, 2026.
+  doi: https://doi.org/10.1109/TCYB.2026.3655536
+  year: 2026
+- citation: J. Barreiro-Gomez, T. E. Duncan, B. Pasik-Duncan and H. Tembine, "Semi-Explicit Solution of Some Discrete-Time Higher-Order-Cost Mean-Field-Type Control," in IEEE Transactions on Cybernetics, 2026.
+  doi: https://doi.org/10.1109/TCYB.2026.3700120
+  year: 2026
+- citation: 'B. Alawode, I. I. Ganapathi, S. Javed, M. Bennamoun and A. Mahmood, "AquaticCLIP: A Vision-Language Foundation Model and Dataset for Underwater Scene Analysis," in IEEE Transactions on Neural Networks and Learning Systems, 2026.'
+  doi: https://doi.org/10.1109/TNNLS.2026.3657138
+  year: 2026
+- citation: 'M. Ud Din, W. Akram, L. Saad Saoud, J. Rosell and I. Hussain, "Multimodel Fusion for Robotic Manipulation: A Systematic Review," in Information Fusion, 2026.'
+  doi: https://doi.org/10.1016/j.inffus.2025.104062
+  year: 2026
+- citation: 'N. Abdel Madjid, A. Ahmad, M. Mebrahtu, Y. Babaa, A. Nasser, S. Malik, B. Hassan, N. Werghi, J. Dias and M. Khonji, "Trajectory prediction for autonomous driving: Progress, limitations, and future directions," in Information Fusion, 2026.'
+  doi: https://doi.org/10.1016/j.inffus.2025.103588
+  year: 2026
+- citation: 'M. Ud Din, J. Rosell, W. Akram, I. Zaplana, M. A. Roa and I. Hussain, "Onto-LLM-TAMP: Knowledge-oriented Task and Motion Planning using Large Language Models," in Robotics and Autonomous Systems, 2026.'
+  doi: https://doi.org/10.1016/j.robot.2026.105404
+  year: 2026
+- citation: 'S. S. Ali, I. I. Ganapathi, S. D. Ali, C. Lucas, E. Le Nuz, T. Dieuleveut, M. Yakubu, N. Werghi, Y. Hingrat, L. Lesobre, I. Hussain, S. Javed and E. Sorato, "AI-Driven Monitoring of Breeding in Vulnerable Houbara Bustards: Multi-Region Camera-Trap Dataset, Open Annotation Tool, and a Dual-Channel Detection Method," in Ecological Informatics, 2026.'
+  year: 2026
+- citation: 'M. U. Rehman, A. B. Bakht and I. Hussain, "DeepAquaEnhance: Hierarchical multi-head attention and adaptive feature fusion for underwater image enhancement," in Ecological Informatics, 2026.'
+  doi: https://doi.org/10.1016/j.ecoinf.2026.103771
+  year: 2026
+- citation: R. Kausar, V. Sudevan, J. Viegas and J. Dias, "A Two-Stage Biologically Inspired Robot Navigation Framework via Reward-Modulated STDP and Obstacle-State Encoding," in IEEE Robotics and Automation Letters, 2026.
+  doi: https://doi.org/10.1109/LRA.2026.3667492
+  year: 2026
+- citation: A. T. Mathew, A. Peringal, D. Caradonna, F. Boyer and F. Renda, "Collision Detection With Analytical Derivatives of Contact Kinematics," in IEEE Robotics and Automation Letters, 2026.
+  doi: https://doi.org/10.1109/lra.2026.3732913
+  year: 2026
+- citation: B. Alawode and S. Javed, "Unsupervised Background Subtraction Using Generator-Discriminator Learning," in IEEE Transactions on Circuits and Systems for Video Technology, 2026.
+  doi: https://doi.org/10.1109/TCSVT.2025.3598078
+  year: 2026
+- citation: A. T. Mathew, A. Y. Alkayas, A. A. Samra Alshehhi, Y. A. Adamu, T. Taha and F. Renda, "A Differentiable Framework for Hollow Tendon-Driven Continuum Robots With Implicit Internal Routing," in IEEE Transactions on Robotics, 2026.
+  doi: https://doi.org/10.1109/tro.2026.3714660
+  year: 2026
+- citation: P. Wang, D. Feliu-Talegon, Y. Sun, Z. Xie, W. Xin, M. S. Nazeer, C. Della Santina, C. Laschi and F. Renda, "Strain-Based Shape and 3-D Force Estimation for Rod-Driven Continuum Robots With Stretch Sensors," in IEEE Transactions on Robotics, 2026.
+  doi: https://doi.org/10.1109/TRO.2026.3653859
+  year: 2026
+- citation: M. U. Rehman, Z. Abbas, M. F. Nasir and I. Hussain, "A multiscale physics-informed framework for robust no-reference underwater image quality evaluation," in Alexandria Engineering Journal, 2026.
+  doi: https://doi.org/10.1016/j.aej.2025.12.048
+  year: 2026
+- citation: M. Ud Din, W. Akram, A. B. Bakht and I. Hussain, "LLM-VLM Fusion Framework for Autonomous Maritime Port Inspection using a Heterogeneous UAV-USV System," in Alexandria Engineering Journal, 2026.
+  doi: https://doi.org/10.1016/j.aej.2026.03.013
+  year: 2026
+- citation: 'M. Ud Din, A. Nadar, J. Rosell and I. Hussain, "RIT: Riemannian Informed Trees for Cost-Adaptive Optimal Motion Planning," in IEEE Robotics and Automation Letters, 2026.'
+  doi: https://doi.org/10.1109/LRA.2026.3728368
+  year: 2026
+- citation: 'M. Elmezain, A. Sultan, M. U. Rehman, S. Alshehhi, M. R. Al Shehhi and I. Hussain, "Coral-CRCA: A Color-Reference Chart Automation algorithm for coral bleaching visualization and severity assessment," in Marine Pollution Bulletin, 2026.'
+  doi: https://doi.org/10.1016/j.marpolbul.2026.119384
+  year: 2026
+  theme: Theme 3
+- citation: L. Saad Saoud and I. Hussain, "Patch-level colorimetric quantification of coral bleaching for marine pollution monitoring using standardized CoralWatch references," in Marine Pollution Bulletin, 2026.
+  doi: https://doi.org/10.1016/j.marpolbul.2026.119480
+  year: 2026
+- citation: B. Alawode, S. Javed, F. A. Dharejo, M. Ummar, A. Mahmood, F. S. Khan and J. Matas, "Underwater visual tracking with a large scale dataset and image enhancement," in Neurocomputing, 2026.
+  doi: https://doi.org/10.1016/j.neucom.2025.132586
+  year: 2026
+- citation: 'S. S. Ali, S. D. Ali, S. Javed, S. Mudigansalage, I. Hussain, C. Lucas, T. Dieuleveut, E. Sorato and N. Werghi, "HBID24K: A New Benchmark Dataset for Vulnerable Houbara Bustard and Intruder Detection in Wildlife Monitoring," in Scientific Data, 2026.'
+  doi: https://doi.org/10.1038/s41597-025-06496-2
+  year: 2026
+  theme: Theme 1
+- citation: C. K. Dinh, V. Marguet, I. Prodan, C. Ocampo-Martinez, N. Quijano and J. Barreiro-Gomez, "B-splines-based mechanism design in population games for distributed evolutionary dynamics formation control," in Control Engineering Practice, 2026.
+  doi: https://doi.org/10.1016/j.conengprac.2025.106676
+  year: 2026
+- citation: M. Al Radi and S. Javed, "Hierarchical vision-language model with comprehensive language description for video anomaly detection," in Knowledge-Based Systems, 2026.
+  doi: https://doi.org/10.1016/j.knosys.2026.115466
+  year: 2026
+- citation: P. K. Muthusamy, M. B. Mohiuddin, A. Peringal, B. Suthar, R. Muthusamy, I. Hussain, L. Seneviratne, and Y. Zweiri, "Aerial manipulation of long objects using adaptive neuro-fuzzy controller under battery variability," Scientific Reports, 2025.
+  doi: https://doi.org/10.1038/s41598-025-94937-8
+  year: 2025
+- citation: I. Boiko, N. V. Kuznetsov, R. N. Mokaev, and E. D. Akimova, "Frequency-domain analysis of a Keldysh-like system," International Journal of Robust and Nonlinear Control, 2025.
+  doi: https://doi.org/10.1002/rnc.70162
+  year: 2025
+- citation: 'M. Heshmat, L. S. Saoud, M. Abujabal, A. Sultan, M. Elmezain, L. Seneviratne, and I. Hussain, "Underwater SLAM meets deep learning: Challenges, multi-sensor integration, and future directions," Sensors.'
+  doi: https://doi.org/10.3390/s25113258
+  year: 2025
+- citation: 'Z. Chen, F. Renda, et al., "A survey on soft robot adaptability: Implementations, applications, and prospects," IEEE Robotics & Automation Magazine.'
+  doi: https://doi.org/10.1109/MRA.2025.3584346
+  year: 2025
+- citation: A. Aslam, S. M. Usman, M. Zubair, A. Yasin, M. Owais, and I. Hussain, "Multi-convolutional neural networks for cotton disease detection using a synergistic deep learning paradigm," PLOS ONE, 2025.
+  doi: https://doi.org/10.1371/journal.pone.0324293
+  year: 2025
+- citation: S. Boumaraf, P. Li, M. Al Radi, F. O. Abdelhafez, A. Behouch, K. Y. Al Awadhi, H. Karki, S. Javed, J. Dias, and N. Werghi, "Optimized Flare Performance Analysis Through Multi-Modal Machine Learning and Temporal Standard Deviation Enhancements," IEEE Access, 2025.
+  doi: https://doi.org/10.1109/ACCESS.2025.3540558
+  year: 2025
+- citation: M. Abdalla and S. Javed, "Training-Free VLM-Based Pseudo Label Generation for Video Anomaly Detection," IEEE Access, 2025.
+  doi: https://doi.org/10.1109/ACCESS.2025.3573594
+  year: 2025
+- citation: 'M. Alansari, K. Alnuaimi, S. Alansari, and S. Javed, "ELTrack: Events-Language Description for Visual Object Tracking," IEEE Access, 2025.'
+  doi: https://doi.org/10.1109/ACCESS.2025.3540445
+  year: 2025
+- citation: A. Gafoor, I. Boiko, and Y. Zweiri, "Reinforcement Learning Generalization for Quadrotor With Slung Load Systems Through Homogeneity Transformations," IEEE Open Journal of the Industrial Electronics Society, 2025.
+  doi: https://doi.org/10.1109/OJIES.2025.3557206
+  year: 2025
+- citation: 'M. Kazim, R. Azzam, B. Roelof, Y. Wehbe, Y. Zweiri, L. Seneviratne, N. Werghi, "Unmanned Aircraft Systems for Precipitation Enhancement: Advancements, Challenges, and Future Prospects," Atmospheric Research, 2025.'
+  link: https://www.sciencedirect.com/science/article/pii/S0169809525004259
+  year: 2025
+- citation: M. Rehan, I. Boiko, and Y. Zweiri, "Analysis of dual-frequency self-excited oscillations in relay feedback systems," Journal of the Franklin Institute, 2025.
+  doi: https://doi.org/10.1016/j.jfranklin.2025.107905
+  year: 2025
+- citation: M. B. Mohiuddin, I. Boiko, V. P. Tran, M. Garratt, A. Abdallah, and Y. Zweiri, "Reinforcement learning for end-to-end UAV slung-load navigation and obstacle avoidance," Scientific Reports, vol. 15, no. 1, Art. no. 18220, 2025.
+  doi: https://doi.org/10.1038/s41598-025-18220-6
+  year: 2025
+- citation: M. Tarnini, S. Iacoponi, A. Infanti, C. Stefanini, G. De Masi, and F. Renda, "Boundary control behaviors of multiple low-cost AUVs using acoustic communication," IEEE Access.
+  doi: https://doi.org/10.1109/ACCESS.2025.3564077
+  year: 2025
+- citation: M. Ahmed, A. Bakht, W. Akram, Y. Dong, L. Seneviratne, and I. Hussain, "Benchmarking vision-based object tracking for USVs in complex maritime environments," IEEE Access.
+  doi: https://doi.org/10.1109/ACCESS.2025.3532299
+  year: 2025
+  theme: Theme 3
+- citation: J. Sun, Z. Niu, M. Ahmed, D. Lin, L. Seneviratne, S. He, Y. Dong, and I. Hussain, "An aerial transport system for manipulation in GNSS-denied marine environments," Journal of Field Robotics.
+  doi: https://doi.org/10.1002/rob.22520
+  year: 2025
+- citation: 'M. Elmezain, L. S. Saoud, A. Sultan, M. Heshmat, L. Seneviratne, and I. Hussain, "Advancing underwater vision: A survey of deep learning models for underwater object recognition and tracking," IEEE Access.'
+  year: 2025
+- citation: 'W. Akram, A. Bakht, M. U. Din, L. Seneviratne, and I. Hussain, "Enhancing aquaculture net pen inspection: A benchmark study on detection and semantic segmentation," IEEE Access.'
+  link: https://ieeexplore.ieee.org/document/10819379
+  year: 2025
+- citation: 'D. Feliu-Talegon, A. Y. Alkayas, Y. A. Adamu, A. T. Mathew, and F. Renda, "Actuation reading insights: Estimating shape and forces in tendon-driven slender soft robots," IEEE/ASME Transactions on Mechatronics.'
+  doi: https://doi.org/10.1109/TMECH.2025.3581774
+  year: 2025
+- citation: 'W. Akram, M. Din, A. Saad, and I. Hussain, "AquaChat: An LLM-guided ROV framework for adaptive inspection of aquaculture net pens," Aquaculture Engineering.'
+  doi: https://doi.org/10.1016/j.aquaeng.2025.102607
+  year: 2025
+- citation: 'W. Akram, M. U. Din, L. S. Saoud, and I. Hussain, "A review of generative AI in aquaculture: Foundations, applications, and future directions for smart and sustainable farming," Aquaculture Engineering.'
+  doi: https://doi.org/10.1016/j.aquaeng.2025.102637
+  year: 2025
+- citation: M. K. Mishra, A. T. Mathew, S. A. Alhaj Mustafa, I. Ben Hmida, A. N. Ahmed, A. Rosyid, B. El-Khasawneh, I. Afgan, and F. Renda, "Strain-based Cosserat rod model for suspended cable-driven parallel robots in construction 3D printing," IEEE Access.
+  doi: https://doi.org/10.1109/ACCESS.2025.3620895
+  year: 2025
+- citation: B. Xu, M. U. Din, and I. Hussain, "Conditional variation autoencoder-based dynamic motion for multi-task imitation learning," Scientific Reports, 2025.
+  doi: https://doi.org/10.1038/s41598-025-93888-4
+  year: 2025
+- citation: M. Salman, Z. Niu, R. Singh, L. Kshetrimayum, and I. Hussain, "Robust control of a compliant manipulator with reduced dynamics and sliding perturbation observer," Scientific Reports, 2025.
+  doi: https://doi.org/10.1038/s41598-025-91904-1
+  year: 2025
+- citation: R. Pannu, M. Zubair, M. Owais, S. Hassan, M. Umair, S. M. Usman, M. A. Albashrawi, and I. Hussain, "Enhanced glaucoma classification through advanced segmentation by integrating cup-to-disc ratio and neuro-retinal rim features," Computerized Medical Imaging and Graphics, 2025.
+  doi: https://doi.org/10.1016/j.compmedimag.2025.102559
+  year: 2025
+- citation: M. Zubair, M. Owais, T. Hassan, M. Bendechache, M. Hussain, I. Hussain, and N. Werghi, "An interpretable framework for gastric cancer classification using multi-channel attention mechanisms and transfer learning on histopathology images," Scientific Reports, 2025.
+  doi: https://doi.org/10.1038/s41598-025-97256-0
+  year: 2025
+- citation: 'M. U. Rehman, Z. Abbas, F. Ullah, and I. Hussain, "AttnW2V-Enhancer: Leveraging attention and Word2Vec for enhanced enhancer prediction," Computational and Structural Biotechnology Journal, 2025.'
+  doi: https://doi.org/10.1016/j.csbj.2025.07.008
+  year: 2025
+- citation: R. Singh, A. Gadade, and I. Hussain, "Remote sensing of strawberry plants using UAVs and deep neural networks," Plant Biology, 2025.
+  doi: https://doi.org/10.1186/s12870-025-07246-7
+  year: 2025
+- citation: K. Ahmad, H. U. Rehman, B. Shah, F. Ali, and I. Hussain, "Dual-model approach for accurate chest disease detection using GViT and Swin Transformer V2," Scientific Reports, 2025.
+  doi: https://doi.org/10.1038/s41598-025-16422-6
+  year: 2025
+- citation: 'M. Belal, T. Hassan, A. Hassan, D. Velayudhan, N. Elhendawi, A. Aljarah, and I. Hussain, "FSID: A novel approach to human activity recognition using few-shot weight imprinting," Scientific Reports, 2025.'
+  doi: https://doi.org/10.1038/s41598-025-04323-7
+  year: 2025
+- citation: M. Kaur, R. Singh, A. Alirezaee, and I. Hussain, "Visual-language transformer-based tomato leaf disease detection for portable greenhouse monitoring devices," Plant Methods, 2025.
+  doi: https://doi.org/10.1186/s13007-025-01456-8
+  year: 2025
+- citation: S. Boumaraf, M. Al Radi, F. O. Abdelhafez, P. Li, K. Y. Al Awadhi, H. Karki, S. Dhelim, and N. Werghi, "Vision-based air-flow monitoring in industrial flares system design using deep convolutional neural networks," Expert Systems with Applications, 2025.
+  doi: https://doi.org/10.1016/j.eswa.2025.126733
+  year: 2025
+- citation: 'D. Velayudhan, A. Ahmed, M. Alansari, N. Gour, A. Behouch, T. Hassan, S. T. Wasim, N. Maalej, M. Naseer, J. Gall, M. Bennamoun, E. Damiani, and N. Werghi, "STING-BEE: Towards Vision-Language Model for Real-World X-ray Baggage Security Inspection," in Proceedings of the 2025 Conference on Computer Vision and Pattern Recognition (CVPR), 2025.'
+  link: https://arxiv.org/abs/2504.02823
+  year: 2025
+- citation: A. G. Haddad, M. B. Mohiuddin, I. Boiko, and Y. Zweiri, "Fuzzy Ensembles of Reinforcement Learning Policies for Systems with Variable Parameters," IEEE Robotics and Automation Letters, 2025.
+  doi: https://doi.org/10.1109/LRA.2025.3559833
+  year: 2025
+- citation: 'M. Alansari, I. Ganapathi, Y. Zweiri, A. Shoufan, and N. Werghi, "EfficientFaceV2S: A lightweight model and a benchmarking approach for drone-captured face recognition," Expert Systems with Applications, 2025.'
+  doi: https://doi.org/10.1016/j.eswa.2025.126786
+  year: 2025
+- citation: 'A. Luvisutto, A. Celani, F. Renda, C. Stefanini, and G. De Masi, "Enhancing collaboration in uncertain environments: Multi-agent reinforcement learning for underwater monitoring," Expert Systems with Applications. Volume 277, 2025, 127256, ISSN 0957-4174.'
+  doi: https://doi.org/10.1016/j.eswa.2025.127256
+  year: 2025
+- citation: 'A. T. Mathew, D. Feliu-Talegon, Y. A. Adamu, I. Ben Hmida, C. Armanini, C. Stefanini, L. Seneviratne, and F. Renda, "ZodiAq: An isotropic flagella-inspired soft underwater drone for safe marine exploration," Soft Robotics.'
+  doi: https://doi.org/10.1089/soro.2024.0036
+  year: 2025
+  theme: Theme 4
+- citation: W. Khan, T. Hassan, M. Ur Rehman, M. Alsaffar, and I. Hussain, "Multiscale convolutional transformer for robust detection of aquaculture defects," Expert Systems with Applications.
+  link: https://www.sciencedirect.com/science/article/abs/pii/S0957417425004427
+  year: 2025
+- citation: Q. Chen, M. Irfan, Q. Yu, J. Sun, M. U. Din, D. Lin, and S. He, "A heterogeneous multi-robot system for autonomous object retrieval in challenging GNSS-denied maritime environments," Journal of Field Robotics.
+  doi: https://doi.org/10.1002/rob.70011
+  year: 2025
+- citation: A. T. Mathew, F. Boyer, V. Lebastard, and F. Renda, "Analytical derivatives of strain-based dynamic model for hybrid soft-rigid robots," The International Journal of Robotics Research.
+  doi: https://doi.org/10.1177/02783649251346209
+  year: 2025
+  theme: Theme 4
+- citation: Y. A. Adamu, D. Feliu-Talegon, A. T. Mathew, and F. Renda, "Three-axis angular strain estimation with Hall effect sensors for proprioception of soft robotic manipulators," IEEE Robotics and Automation Letters.
+  doi: https://doi.org/10.1109/LRA.2025.3588782
+  year: 2025
+- citation: A. Y. Alkayas, A. T. Mathew, D. Feliu-Talegon, Y. Zweiri, T. G. Thuruthel, and F. Renda, "Structure-preserving model order reduction of slender soft robots via autoencoder-parameterized strain," IEEE Robotics and Automation Letters.
+  doi: https://doi.org/10.1109/LRA.2025.3606389
+  year: 2025
+- citation: M. M. Mohsan, B. Hasnen, T. Hassan, L. Seneviratne, and I. Hussain, "A wearable thumb device for fruit firmness estimation with vision-based tactile sensing," Computers and Electronics in Agriculture, 2025.
+  doi: https://doi.org/10.1016/j.compag.2025.110593
+  year: 2025
+  theme: Theme 3
+- citation: M. M. Mohsan, B. Hasnen, T. Hassan, M. U. Ahmed, N. Werghi, L. Seneviratne, and I. Hussain, "SwishFormer for robust firmness and ripeness recognition of fruits using visual tactile imagery," Postharvest Biology and Technology, vol. 225, Art. no. 113487, 2025.
+  doi: https://doi.org/10.1016/j.postharvbio.2025.113487
+  year: 2025
+- citation: 'L. S. Saoud, L. Lesobre, E. Sorato, S. Al Qaydi, Y. Hingrat, L. Seneviratne, and I. Hussain, "HuBot: A biomimicking mobile robot for non-disruptive bird behavior study," Ecological Informatics, 2024.'
+  doi: https://doi.org/10.1016/j.ecoinf.2024.102939
+  year: 2025
+- citation: 'K. Naveed, W. Hussain, I. Hussain, and D. Lee, "Help me through: Imitation learning-based active view planning," IEEE Transactions on Robotics, 2025.'
+  doi: https://doi.org/10.1109/TRO.2025.3582817
+  year: 2025
+- citation: 'M. Owais, I. Fahmya, L. Seneviratne, and I. Hussain, "SAMConvFormer+LLM: Synergistic fusion of Segment Anything Model with joint convolutional transformer and large language model for dense agricultural crop analysis," Computers and Electronics in Agriculture, 2025.'
+  doi: https://doi.org/10.1016/j.compag.2025.111192
+  year: 2025
+- citation: 'M. Owais, M. Shafay, M. Zubair, S. Mohammed, L. Seneviratne, and I. Hussain, "AgriVision: A benchmark dataset for advancing real-world robotic vision in densely fruited blueberry crops," Scientific Data, 2025.'
+  doi: https://doi.org/10.1038/s41597-025-06263-3
+  year: 2025
+- citation: R. Singh, L. Seneviratne, and I. Hussain, "A comprehensive review of current robot-based pollinators for crop pollination," Artificial Intelligence Review, 2025.
+  doi: https://doi.org/10.1007/s10462-025-11409-1
+  year: 2025
+- citation: A. Abubakar, Y. Zweiri, A. Haddad, R. Alhammadi, M. Yakubu, and L. Seneviratne, "Physics-informed LSTM-based delay compensation framework for high-fidelity teleoperation of wheeled mobile robots," Robotics and Autonomous Systems, 2025.
+  doi: https://doi.org/10.1016/j.robot.2025.105265
+  year: 2025
+- citation: F. Renda, A. Mathew and D. F. Talegon, "Dynamics and Control of Soft Robots With Implicit Strain Parametrization," in IEEE Robotics and Automation Letters, vol. 9, no. 3, pp. 2782–2789, March 2024.
+  doi: https://doi.org/10.1109/LRA.2024.3360813
+  year: 2024
+- citation: 'P. Pustina, C. D. Santina, F. Boyer, A. De Luca and F. Renda, "Input Decoupling of Lagrangian Systems via Coordinate Transformation: General Characterization and its Application to Soft Robotics," in IEEE Transactions on Robotics.'
+  doi: https://doi.org/10.1109/TRO.2024.3370089
+  year: 2024
+- citation: 'Z. Chen, F. Renda, A. LeGall, L. Mocellin, M. Bernabei, T. Dangel, "Data-Driven Methods Applied to Soft Robot Modeling and Control: A Review," in IEEE Transactions on Automation Science and Engineering.'
+  doi: https://doi.org/10.1109/TASE.2024.3377291
+  year: 2024
+- citation: A. T. Mathew, D. Feliu-Talegon, A. Y. Alkayas, F. Boyer, F. Renda, "Reduced Order Modeling of Hybrid Soft-Rigid Robots Using Global, Local, and State-dependent Strain Parameterization," in The International Journal of Robotics Research, 2024;0(0).
+  doi: https://doi.org/10.1177/02783649241262333
+  year: 2024
+- citation: B. Hassan, H. Raja, T. Hassan, M. Akram, Alaa A. Abd-alrazaq, S. Yousefi, N. Werghi, "A Comprehensive Review of Artificial Intelligence Models for Screening Major Retinal Diseases," in Artificial Intelligence Review.
+  doi: https://doi.org/10.1007/s10462-024-10736-z
+  year: 2024
+- citation: F. Zayer, H. Ajmi, A. H. Fredj, H. Belgacem, B. Mohammad, N. Werghi, J. Dias, "Efficient and lightweight in-memory computing architecture for hardware security," in Journal of Parallel and Distributed Computing.
+  doi: https://doi.org/10.1016/j.jpdc.2024.104898
+  year: 2024
+- citation: T. Hassan, B. Hassan, M. Owais, D. Velayudhan, J. Dias, M. Ghazal, N. Werghi, "Incremental convolutional transformer for baggage threat detection," in Pattern Recognition.
+  doi: https://doi.org/10.1016/j.patcog.2024.110493
+  year: 2024
+- citation: 'W. Akram, T. Hassan, H. Toubar, M. Ahmed, N. Miškovic, L. Seneviratne, and I. Hussain, "Aquaculture defects recognition via multi-scale semantic segmentation," Expert Systems with Applications 237 (2024): 121197.'
+  doi: https://doi.org/10.1016/j.eswa.2023.121197
+  year: 2024
+  theme: Theme 3
+- citation: 'Bakht, A. B., Jia, Z., Din, M. U., Akram, W., Saoud, L. S., Seneviratne, L., Lin, D., He, S. and Hussain, I., 2024. "MuLA-GAN: Multi-level attention GAN for enhanced underwater visibility," Ecological Informatics, p. 102631.'
+  doi: https://doi.org/10.1016/j.ecoinf.2024.102631
+  year: 2024
+- citation: 'Rehman, M. U., Nizami, I. F., Majid, M., Ullah, F., Hussain, I. and Chong, K. T., 2024. "CN-BSRIQA: Cascaded network-blind super-resolution image quality assessment," Alexandria Engineering Journal, 91, pp. 580–591.'
+  doi: https://doi.org/10.1016/j.aej.2024.02.007
+  year: 2024
+- citation: B. Hasanen, B. Suthar, Y. Zweiri, L. Seneviratne, I. Hussain, "Design of Twisted String Actuated Flexure Joint for Supernumerary Robotic Arm for Bi-manual Tasks," in IEEE Sensors.
+  link: https://ieeexplore.ieee.org/document/10596036
+  year: 2024
+- citation: 'M. Belal, M. Alsheikh, A. Aljarah, I. Hussain, "Deep Learning Approaches for Enhanced Lower-Limb Exoskeleton Control: A Review," in IEEE Access, 2024.'
+  link: https://ieeexplore.ieee.org/document/10556541
+  year: 2024
+- citation: 'B. Suthar, M. Awad, I. Hussain, L. Seneviratne, Y. Zweiri, "Design of Robotic Finger Using Twisted String Actuator with Modular Passive Return Rotational Joints to Achieve High Grasping Force: Application to Wearable Sixth Finger," in Mechatronics, 2024.'
+  doi: https://doi.org/10.1016/j.mechatronics.2024.103157
+  year: 2024
+  theme: Theme 4
+- citation: 'M. Dragusanu, D. Troisi, B. Suthar, I. Hussain, D. Pratichizzo, M. Malvezzi, "MGlove-TS: a Modular Soft Glove based on Twisted String Actuators and Flexible Structures," in Mechatronics, 2024.'
+  doi: https://doi.org/10.1016/j.mechatronics.2024.103141
+  year: 2024
+- citation: R. Singh, L. Seneviratne, I. Hussain, "Robust Pollination for Tomato farming using Deep learning and Visual servoing," Robotica.
+  link: https://www.cambridge.org/core/product/748E668CA2269A4B0BFAA3B2A3B67AC1
+  year: 2024
+- citation: A. Khan, T. Hassan, M. Shafay, I. Fahmy, N. Werghi, L. Seneviratne, I. Hussain, "Tomato Maturity Recognition with Convolutional Transformers," in Scientific Reports.
+  doi: https://doi.org/10.1038/s41598-023-50129-w
+  year: 2024
+  theme: Theme 3
+- citation: 'M. Alansari, O. Abdul Hay, S. Alansari, S. Javed, A. Shoufan, Y. Zweiri, N. Werghi, "Drone-Person Tracking in Uniform Appearance Crowd: A New Dataset," Sci Data. 2024 Jan 2;11(1):15. PMID: 38167525; PMCID: PMC10762134.'
+  doi: https://doi.org/10.1038/s41597-023-02810-y
+  year: 2024
+- citation: A. Rehan, I. Boiko, Y. Zweiri, "Chaotic Chattering in Sliding Mode Control Systems," IEEE Transactions on Automatic Control.
+  link: https://ieeexplore.ieee.org/document/10536157
+  year: 2024
+- citation: A. Peringal, M. Chehadeh, I. Boiko, Y. Zweiri, "Relay-based Identification of Aerodynamic and Delay Sensor Dynamics with Applications for Unmanned Aerial Vehicles," IEEE Sensors.
+  link: https://ieeexplore.ieee.org/document/10471282
+  year: 2024
+- citation: M. Basheer Mohiuddin, I. Boiko, R. Azzam, Y. Zweiri, "Closed-loop stability analysis of deep reinforcement learning controlled systems with experimental validation," IET Control Theory & Applications (2024).
+  doi: https://doi.org/10.1049/cth2.12712
+  year: 2024
+- citation: 'M. Salah, A. Ayyad, M. Humais, D. Gehrig, A. Abusafieh, L. Seneviratne, D. Scaramuzza, and Y. Zweiri, "E-calib: A fast, robust and accurate calibration toolbox for event cameras," IEEE Transactions on Image Processing (2024).'
+  link: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10555516
+  year: 2024
+- citation: R. Alhammadi, Y. Zweiri, A. Abubakar, M. Yakubu, L. Abuassi, Lakmal Seneviratne, "Event-based Slip Estimation Framework for Space Rovers Soft Terrains," IEEE Access 2024.
+  link: https://ieeexplore.ieee.org/document/10613755/
+  year: 2024
+- citation: 'A. Rehan, I. Boiko, and Y. Zweiri, "Autotuning of PID controller using the modified relay feedback test and optimization under uncertainty principle for robotic manipulators," IET Control Theory & Applications 18.5 (2024): 581–602.'
+  doi: https://doi.org/10.1049/cth2.12592
+  year: 2024
+- citation: Y. Alkendi, R. Azzam, S. Javed, L. Seneviratne, Y. Zweiri, "Neuromorphic Vision-based Motion Segmentation with Graph Transformer Neural Network," IEEE Transactions on Multimedia, 2024.
+  doi: https://doi.org/10.1109/TMM.2024.3521662
+  year: 2024
+- citation: R. Azzam, M. Chehadeh, O. Abdul Hay, M. A. Humais, I. Boiko, Y. Zweiri, "Learning-based navigation and collision avoidance through reinforcement for UAVs," IEEE Transactions on Aerospace and Electronic Systems (2023).
+  year: 2024
+- citation: 'P. K. Muthusamy, B. Suthar, R. Muthusamy, M. Garratt, Hemanshu Pota, L. Seneviratne, "Self-organizing BFBEL control system for a UAV under wind disturbance," IEEE Transactions on Industrial Electronics 71.5 (2023): 5021–5033.'
+  year: 2024
+- citation: 'Y. Alkendi, R. Azzam, S. Javed, L. Seneviratne, Y. Zweiri, "Neuromorphic camera denoising using graph neural network-driven transformers," IEEE Transactions on Neural Networks and Learning Systems 35.3 (2022): 4110–4124.'
+  year: 2024
+- citation: 'A. Y. Alkayas, A. T. Mathew, D. Feliu-Talegon, P. Deng, T. G. Thuruthel and F. Renda, "Soft Synergies: Model Order Reduction of Hybrid Soft-Rigid Robots via Optimal Strain Parameterization," in IEEE Transactions on Robotics, vol. 41, pp. 1118–1137, 2025.'
+  doi: https://doi.org/10.1109/TRO.2024.3522182
+  year: 2024
+  theme: Theme 4
+- citation: M. E. Hanbaly, S. Iacoponi, A. Infanti, C. Stefanini, G. de Masi and F. Renda, "Inverse Dynamics Modeling as a State Estimation Aid for Underwater Robots Navigation," in IEEE Access, vol. 12, pp. 159214–159225, 2024.
+  doi: https://doi.org/10.1109/ACCESS.2024.3487495
+  year: 2024
+- citation: 'A. A. S. AlShehhi, C. Armanini, A. T. Mathew, D. Feliu-Talegon and F. Renda, "Trident: A Multi-Functional Soft Appendage for Underwater Locomotion and Grasping," in IEEE Robotics and Automation Letters, vol. 10, no. 1, pp. 436–443, Jan. 2025.'
+  doi: https://doi.org/10.1109/LRA.2024.3504238
+  year: 2024
+- citation: D. Feliu-Talegon, A. T. Mathew, A. Y. Alkayas, Y. A. Adamu and F. Renda, "Dynamic Shape Estimation of Tendon-Driven Soft Manipulators via Actuation Readings," in IEEE Robotics and Automation Letters, vol. 10, no. 1, pp. 780–787, Jan. 2025.
+  doi: https://doi.org/10.1109/LRA.2024.3511406
+  year: 2024
+  theme: Theme 4
+- citation: R. Singh, A. Khan, L. Seneviratne, and I. Hussain, "Deep learning approach for detecting tomato flowers and buds in greenhouses on 3P2R gantry robot," Scientific Reports, vol. 14, no. 1, 2024.
+  doi: https://doi.org/10.1038/s41598-024-71013-1
+  year: 2024
+- citation: 'M. Rehman, H. Eesaar, Z. Abbas, L. Seneviratne, I. Hussain, and K. Chong, "Advanced drone-based weed detection using feature-enriched deep learning approach," Knowledge-Based Systems (2024): 112655.'
+  doi: https://doi.org/10.1016/j.knosys.2024.112655
+  year: 2024
+- citation: 'M. Owais, M. Zubair, L. Seneviratne, N. Werghi, and I. Hussain, "Unified Synergistic Deep Learning Framework for Multimodal 2-D and 3-D Radiographic Data Analysis: Model Development and Validation," IEEE Access, vol. 12, pp. 159688–159705.'
+  doi: https://doi.org/10.1109/ACCESS.2024.3487575
+  year: 2024
+- citation: M. Zubair, M. Owais, T. Mahmood, S. Iqbal, S. M. Usman, and I. Hussain, "Enhanced gastric cancer classification and quantification interpretable framework using digital histopathology images," Scientific Reports, 14, 22533, 2024.
+  doi: https://doi.org/10.1038/s41598-024-73823-9
+  year: 2024
+- citation: 'L. Kshetrimayum, A. Khan, I. Elsayed, B. Suthar, L. Seneviratne, and I. Hussain, "Advancements in Precision Spraying of Agricultural Robots: A Comprehensive Review," IEEE Access (2024).'
+  link: https://ieeexplore.ieee.org/document/10654275
+  year: 2024
+- citation: N. Afzal, M. Rehman, L. Seneviratne, I. Hussain, "The Convergence of AI and Animal-Inspired Robots for Ecological Conservation," Ecological Informatics, 2024.
+  year: 2024
+- citation: R. Singh, L. Seneviratne, and I. Hussain, "A Deep Learning-Based Approach to Strawberry Grasping using a Telescopic-Link Differential Drive Mobile Robot in ROS-Gazebo for Greenhouse Digital Twin Environments," in IEEE Access.
+  link: https://ieeexplore.ieee.org/document/10807213
+  year: 2024
+- citation: A. Ouyoucef, Q. Peyron, V. Lebastard, F. Renda, G. Zheng and F. Boyer, "Duality of the Existing Geometric Variable Strain Models for the Dynamic Modeling of Continuum Robots," in IEEE Robotics and Automation Letters, vol. 10, no. 2, pp. 1848–1855, Feb. 2025.
+  doi: https://doi.org/10.1109/LRA.2024.3524898
+  year: 2024
+- citation: D. Feliu-Talegon, Y. A. Adamu, A. T. Mathew, A. Y. Alkayas, and F. Renda, "Advancing Soft Robot Proprioception Through 6D Strain Sensors Embedding," Soft Robotics.
+  doi: https://doi.org/10.1089/soro.2024.0017
+  year: 2024
+  theme: Theme 4
+- citation: M. Yakubu, Y. Zweiri, L. Abuassi, R. Azzam, A. Abubakar, and A. Busoud, "A Novel Mobility Concept for Terrestrial Wheel-Legged Lunar Rover," in IEEE Access, vol. 13, pp. 15618–15638, 2025.
+  doi: https://doi.org/10.1109/ACCESS.2025.3529262
+  year: 2024
+- citation: 'M. Yakubu, Y. Zweiri, R. Azzam, R. Alhammadi, A. Abubakar, and L. Seneviratne, "DRL-SAPER: Deep Reinforcement Learning Approach for High Slip Terrain Avoidance in Planetary Exploration Rovers," IEEE Transactions on Artificial Intelligence, 2024.'
+  year: 2024
+- citation: A. Abubakar, Y. Zweiri, R. Alhammadi, M. B. Mohiuddin, M. Yakubu and L. Seneviratne, "Predictor-Based Control for Delay Compensation in Bilateral Teleoperation of Wheeled Rovers on Soft Terrains," in IEEE Access, vol. 12, pp. 111593–111610, 2024.
+  doi: https://doi.org/10.1109/ACCESS.2024.3443204
+  year: 2024
+earlier:
+- citation: 'Mazhar, S., Sun, G., Bilal, A., Hassan, B., Li, Y., Zhang, J.,... & Hassan, T. "AUnet: A Deep Learning Framework for Surface Water Channel Mapping Using Large-Coverage Remote Sensing Images and Sparse Scribble Annotations from OSM Data," Remote Sensing, 14(14), 3283, 2022.'
+  period: July 2022 to March 2023
+- citation: C. Armanini, A. A. Alshehhi, A. T. Mathew, I. B. Hmida, C. Stefanini and F. Renda, "Model-Based Design Optimization of Underwater Flagellate Propellers," in IEEE Robotics and Automation Letters, vol. 7, no. 4, pp. 10089-10096, Oct. 2022.
+  period: July 2022 to March 2023
+  link: https://doi.org/10.1109/LRA.2022.3192886
+- citation: Mengaldo, G., Renda, F., Brunton, S.L. et al. A concise guide to modelling the physics of embodied intelligence in soft robotics. Nature Reviews Physics(2022).
+  period: July 2022 to March 2023
+  link: https://doi.org/10.1038/s42254-022-00481-z
+- citation: Abdulla Ayyad, Mohamad Halwani, Dewald Swart, Rajkumar Muthusamy, Fahad Almaskari, Yahya Zweiri, Neuromorphic Vision Based Control for Precise Positioning of Robotic Drilling Systems, Robotics and Computer-Integrated Manufacturing Journal, July 2022.
+  period: July 2022 to March 2023
+  link: https://arxiv.org/abs/2201.01626
+- citation: Y Alkendi, R Azzam, A Ayyad, S Javed, L Seneviratne, Y Zweiri, Neuromorphic Camera Denoising using Graph Neural Network-driven Transformers, IEEE Transactions on Neural Networks and Learning Systems, Aug 2022.
+  period: July 2022 to March 2023
+  link: https://arxiv.org/abs/2112.09685
+- citation: O Faris, R Muthusamy, F Renda, I Hussain, D Gan, L Seneviratne, Y Zweiri, Proprioception and Exteroception of a Soft Robotic Finger using Neuromorphic Vision-based Sensing.
+  period: July 2022 to March 2023
+  link: https://www.semanticscholar.org/paper/Proprioception-and-Exteroception-of-a-Soft-Robotic-Faris-Muthusamy/5ba5542247482b99a570c09e16eb05af61bc0de4
+- citation: Iyyakutti Iyappan Ganapathi, Sajid Javed, Syed Sadaf Ali, Arif Mahmood, Ngoc-Son Vu, Naoufel Werghi,Learning to localize image forgery using end-to-end attention network,Neurocomputing, Volume 512,2022,Pages 25-39,ISSN 0925-2312.
+  period: July 2022 to March 2023
+  link: https://doi.org/10.1016/j.neucom.2022.09.060
+- citation: Ali Khan, Somaiya Khan, Bilal Hassan, Jorge Dias, and Zhonglong Zheng, CNN Based Smoker Classification and Detection in Smart City".
+  period: July 2022 to March 2023
+  link: https://mdpi-res.com/d_attachment/sensors/sensors-22-00892/article_deploy/sensors-22-00892.pdf
+- citation: 'S. Javed, M. Danelljan, F. S. Khan, M. H. Khan, M. Felsberg and J. Matas, "Visual Object Tracking with Discriminative Filters and Siamese Networks: A Survey and Outlook," IEEE Transactions on Pattern Analysis and Machine Intelligence, August 2022.'
+  period: July 2022 to March 2023
+  link: https://arxiv.org/abs/2112.02838
+- citation: 'CM-UNet: ConvMixer UNet for Segmentation of Unknown Objects in Cluttered Scenes, IEEE Access, vol. 10, pp. 123622-123633, 2022.'
+  period: July 2022 to March 2023
+  link: https://doi.org/10.1109/ACCESS.2022.3224588
+- citation: T. Hassan, M. Shafay, B. Hassan, M. U. Akram, A. ElBaz and N. Werghi, "Distillation Driven Instance Segmentation for Grading Prostate Cancer," Computers in Biology and Medicine.
+  period: July 2022 to March 2023
+- citation: 'A. T. Mathew, I. M. B. Hmida, C. Armanini, F. Boyer and F. Renda, "SoRoSim: A MATLAB Toolbox for Hybrid Rigid-Soft Robots Based on the Geometric Variable-Strain Approach," in IEEE Robotics & Automation Magazine.'
+  period: July 2022 to March 2023
+  link: https://doi.org/10.1109/MRA.2022.3202488
+- citation: 'Olivier Monga, Frédéric HECHT, Serge MOTO, Mouad KLAI, Bruno MBE, Jorge DIAS, Patricia GARNIER, Valérie POT, "Generic tool for numerical simulation of transformation-diffusion processes in complex volume geometric shapes: application to microbial decomposition of organic matter," Computers and Geosciences.'
+  period: July 2022 to March 2023
+- citation: M. Salah, M. Chehadeh, M. Humais, M. Wahbah, A. Ayyad, R. Azzam, L. Seneviratne, Y. Zweiri, "A Neuromorphic Vision-Based Measurement for Robust Relative Localization in Future Space Exploration Missions," in IEEE Transactions on Instrumentation and Measurement, 2022.
+  period: July 2022 to March 2023
+  link: https://doi.org/10.1109/TIM.2022.3217513
+- citation: 'Abdur Rosyid, Cesare Stefanini, and Bashar El-Khasawneh, A Reconfigurable Parallel Robot for On-Structure Machining of Large Structures, Robotics, 11(5): 110, 2022.'
+  period: July 2022 to March 2023
+  link: https://doi.org/10.3390/robotics11050110
+- citation: Magalhães, S. C., dos Santos, F. N., Machado, P., Moreira, A. P., & Dias, J., "Benchmarking Edge Computing Devices for Grape Bunches and Trunks Detection using Accelerated Object Detection Single Shot MultiBox Deep Learning Models," Engineering Applications of Artificial Intelligence.
+  period: July 2022 to March 2023
+  link: https://www.sciencedirect.com/science/article/pii/S0952197622005942
+- citation: Karapetyan, Areg, K. Elbassioni, M. Khonji, and S. C.- K. Chau, "Approximations for Generalized Unsplittable Flow on Paths With Application to Power Systems Optimization,"Annals of Operations Research."
+  period: July 2022 to March 2023
+  link: https://arxiv.org/pdf/1709.05876.pdf
+- citation: F. B. Naeini, S. Kachole, D. Makris and Y. Zweiri, "Event Augmentation for Contact Force Measurements," in IEEE Access, 2022.
+  period: July 2022 to March 2023
+  link: https://doi.org/10.1109/ACCESS.2022.3224584
+- citation: O. Abdul Hay, M. Chehadeh, A. Ayyad, M. Wahbah, M. Humais, I. Boiko, L. Seneviratne, Y. Zweiri, "Noise Tolerant Identification and Tuning Approach Using Deep Neural Networks for Visual Servoing Applications," in IEEE Transactions on Robotics, 2022.
+  period: July 2022 to March 2023
+  link: https://arxiv.org/pdf/2107.01581v2
+- citation: A. Rehan, I. Boiko, Y. Zweiri, "Analysis of Chattering in Homogeneous Sliding Mode Controllers using the Locus of a Perturbed Relay System", in International Journal of Robust Nonlinear Control, 2022.
+  period: July 2022 to March 2023
+  link: https://onlinelibrary.wiley.com/doi/10.1002/rnc.6538
+- citation: F. Boyer, V. Lebastard, F. Candelier, F. Renda and M. Alamir, "Statics and Dynamics of Continuum Robots Based on Cosserat Rods and Optimal Control Theories," in IEEE Transactions on Robotics.
+  period: July 2022 to March 2023
+  link: https://doi.org/10.1109/TRO.2022.3226112
+- citation: Sajid Javed, Arif Mahmood, Talha Qaiser, and Naoufel Werghi, "Knowledge Distillation in Histology Landscape by Multi-Layer Features Supervision," IEEE Journal of Biomedical and Health Informatics (2023).
+  period: July 2022 to March 2023
+  link: https://ieeexplore.ieee.org/abstract/document/10018566/
+- citation: Taimur Hassan, Samet Akcay, Bilal Hassan, Mohammed Bennamoun, Salman Khan, Jorge Dias, Naoufel Werghi, "Cascaded Structure Tensor for Robust Baggage Threat Detection," Neural Computing and Applications (2023).
+  period: July 2022 to March 2023
+  link: https://link.springer.com/article/10.1007/s00521-023-08296-4
+- citation: Omar Faris, Irfan Hussain, Yahya Zweiri, "Design and Experimental Evaluation of a Sensorized Parallel Gripper with Optical Mirroring Mechanism". Mechatronics, 2023.
+  period: July 2022 to March 2023
+  link: https://www.sciencedirect.com/science/article/pii/S0957415823000119
+- citation: Abdullah Mohiuddin, Tarek Taha, Yahya Zweiri, Dongming Gan, "Dual-UAV Payload Transportation Using Optimized Velocity Profiles Via Real-Time Dynamic Programming". Drones, 2023.
+  period: July 2022 to March 2023
+  link: https://www.mdpi.com/2504-446X/7/3/171
+- citation: 'C. Armanini, F. Boyer, A. T. Mathew, C. Duriez and F. Renda, "Soft Robots Modeling: A Structured Overview," in IEEE Transactions on Robotics.'
+  period: July 2022 to March 2023
+  link: https://doi.org/10.1109/TRO.2022.3231360
+- citation: 'Zhang, A. Ghimire, S. Javed, J. Dias, N. Werghi, "Robot-Person Tracking in a Uniform Appearance Scenarios: A New Dataset and Challenges", IEEE Transactions on Human-Machine Systems, 2023.'
+  period: July 2022 to March 2023
+  link: https://arxiv.org/abs/2205.10553
+- citation: R. Azzam, I. Boiko, Y. Zweiri, "Swarm Cooperative Navigation Using Centralized Training and Decentralized Execution", Drones, 2023.
+  period: July 2022 to March 2023
+  link: https://www.mdpi.com/2504-446X/7/3/193/html
+- citation: Li, L. Xun, G. Zheng and F. Renda, "Discrete Cosserat Static Model-Based Control of Soft Manipulator," in IEEE Robotics and Automation Letters, vol. 8, no. 3, pp. 1739-1746, March 2023.
+  period: July 2022 to March 2023
+  link: https://ieeexplore.ieee.org/document/10041751/
+- citation: A. Rosyid, C. Stefanini and B. El-Khasawneh, "A Novel Reconfigurable 3-DOF Parallel Kinematics Machine," ASME Journal of Mechanisms and Robotics.
+  period: July 2022 to March 2023
+  link: https://doi.org/10.1115/1.4056683
+- citation: Abdulla Ayyad, Mohamad Chehadeh, Pedro Henrique Silva, Mohamad Wahbah, Oussama Abdul Hay, Igor Boiko, Yahya Zweiri, "Multirotors From Takeoff to Real-Time Full Identification Using the Modified Relay Feedback Test and Deep Neural Networks," in IEEE Transactions on Control Systems Technology, vol. 30, no. 4, pp. 1561-1577, July 2022.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1109/TCST.2021.3114265
+- citation: Xiaoqian Huang, Mohammed Halwani, Rajkumar Muthusamy, Abdulla Ayyad, Dewald Swart, Lakmal Seneviratne, Dongming Gan, Yahya Zweiri. Real-time grasping strategies using event camera. Journal of Intelligent Manufacturing 33, 593–615 (2022).
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1007/s10845-021-01887-9
+- citation: Randa Almadhoun, Tarek Taha, Lakmal Seneviratne and Yahya Zweiri, "Multi-Robot Hybrid Coverage Path Planning for 3D Reconstruction of Large Structures," in IEEE Access.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1109/ACCESS.2021.3139080
+- citation: Mohamad Chehadeh, Mohamad Wahbah, Mohammed Awad, Oussama AbdulHay, K. A. Handawi, Lakmal Seneviratne, Greatbatch, and Yahya Zweiri (2021). Aerial firefighting system for suppression of incipient cladding fires. Field Robotics, 1, 203–230.
+  period: July 2021 to July 2022
+  link: https://www.researchgate.net/publication/356843731_Aerial_firefighting_system_for_suppression_of_incipient_cladding_fires
+- citation: Abdulaziz Alkayas, Mohamad Chehadeh, Abdulla Ayyad and Yahya Zweiri, "Systematic Online Tuning of Multirotor UAVs for Accurate Trajectory Tracking Under Wind Disturbances and In-Flight Dynamics Changes," in IEEE Access, vol. 10, pp. 6798-6813, 2022.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1109/ACCESS.2022.3142388
+- citation: Mohamad Wahbah, Mohamad Chehadeh, Mahmoud Hamandi, Lakmal Seneviratne and Yahya Zweiri, "Real-time Adaptive Dynamics Based State Estimation Scheme for Unmanned Aircrafts," in IEEE Sensors Journal, 2022.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1109/JSEN.2022.3183187
+- citation: Umer Hameed Shah, Rajkumar Muthusamy, Dongming Gan, Yahya Zweiri, Lakmal Seneviratne. On the Design and Development of Vision-based Tactile Sensors. Journal of Intelligent & Robotic Systems, 102, 82 (2021).
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1007/s10846-021-01431-0
+- citation: Sotirios Spanogiannopoulos, Yahya Zweiri, Lakmal Seneviratne, Sampling-based Non-Holonomic Path Generation for Self-driving Cars. Journal of Intelligent & Robotic Systems, 104, 14 (2022).
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1007/s10846-021-01440-z
+- citation: 'Amehri, W., Zheng, G., Kruszewski, A., and Renda, F. (June 28, 2021). "Discrete Cosserat Method for Soft Manipulators Workspace Estimation: an Optimization-Based Approach." ASME. J. Mechanisms Robotics.'
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1115/1.4051609
+- citation: 'C. Armanini, M. Farman, M. Calisti, F. Giorgio-Serchi, C. Stefanini and F. Renda, "Flagellate Underwater Robotics at Macroscale: Design, Modeling, and Characterization," in IEEE Transactions on Robotics.'
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1109/TRO.2021.3094051
+- citation: Hussain I, Albalasie A, Awad MI, Tamizi K, Niu Z, Seneviratne L, Gan D. Design and Control of a Discrete Variable Stiffness Actuator with Instant Stiffness Switch for Safe Human-Robot Interaction. IEEE Access.pp 1-17. 2021 Aug 16. ISSN:2169-3536.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1109/ACCESS.2021.3105587
+- citation: R. Prasad, M. El-Rich, M. I. Awad, I. Hussain, H. F. Jelinek, M. U. Huzaifa and K. Khalaf, "A Framework for Determining the Performance and Requirements of Cable-Driven Mobile Lower Limb Rehabilitation Exoskeletons," Frontiers in Bioengineering and Biotechnology, 2022.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.3389/fbioe.2022.920462
+- citation: 'Nour Al-Rahmani, Dhanya Menoth Mohan, Mohammad I. Awad, Sabahat Asim Wasti, Irfan Hussain, Kinda Khalaf, Lower-Limb Robotic Assistance Devices for Drop Foot: A Review, IEEE Access.'
+  period: July 2021 to July 2022
+  link: https://ieeexplore.ieee.org/document/9773351/
+- citation: Toubar, H., Awad, M. I., Boushaki, M. N., Niu, Z., Khalaf, K., & Hussain, I. (2022). Design, modeling, and control of a Series Elastic Actuator with Discretely Adjustable Stiffness (SEADAS). Mechatronics, 86, 102863.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1016/j.mechatronics.2022.102863
+- citation: Niu Z, Awad MI, Shah UH, Boushaki MN, Zweiri Y, Seneviratne L, Hussain I. Towards Safe Physical Human-Robot Interaction by Exploring the Rapid Stiffness Switching Feature of Discrete Variable Stiffness Actuation. IEEE Robotics and Automation Letters. 2022 Jun 22.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1109/LRA.2022.3185366
+- citation: 'Rose, Chad Gregory, Dongming Gan, and Irfan Hussain. Wearable Robots and Sensorimotor Interfaces: Augmentation, Rehabilitation, Assistance or substitution of human sensorimotor function"." Frontiers in Neurorobotics: 148.'
+  period: July 2021 to July 2022
+  link: https://doi.org/10.3389/fnbot.2022.954865
+- citation: F. Renda, C. Armanini, A. Mathew and F. Boyer, "Geometrically-Exact Inverse Kinematic Control of Soft Manipulators With General Threadlike Actuators' Routing," in IEEE Robotics and Automation Letters, vol. 7, no. 3, pp. 7311-7318, July 2022.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1109/LRA.2022.3183248
+- citation: 'Prattichizzo, D., Pozzi, M., Baldi, T. L., Malvezzi, M., Hussain, I., Rossi, S., & Salvietti, G. (2021). Human augmentation by wearable supernumerary robotic limbs: review and perspectives. Progress in Biomedical Engineering, 3(4), 042005.'
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1088/2516-1091/ac2294
+- citation: 'Divya Velayudhan, Taimur Hassan, Ernesto Damiani, and Naoufel Werghi, "Recent Advances in Baggage Threat Detection: A Comprehensive and Systematic Survey", ACM Computing Surveys, July 2022.'
+  period: July 2021 to July 2022
+  link: https://dl.acm.org/doi/full/10.1145/3549932
+- citation: 'JMWR McElhinney, MK Catacutan, A Mawart, A Hasan, J Dias, "Interfacing Machine Learning and Microbial Omics: A Promising Means to Address Environmental Challenges" Frontiers in Microbiology 13.'
+  period: July 2021 to July 2022
+- citation: S. Javed, A. Mahmood, J. Dias, L. Seneviratne and N. Werghi, "Hierarchical Spatiotemporal Graph Regularized Discriminative Correlation Filter for Visual Object Tracking," in IEEE Transactions on Cybernetics.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1109/TCYB.2021.3086194
+- citation: Sufian A.Badawi, Muhammad Mooazam Fraz, Muhammad Shehzad,Imran Mahmood, Sajid Javed, Emad Mosalama, Ajay Kamath, Detection and Grading of Hypertensive Retinopathy using Vessels Tortuosity and Arteriovenous Ratio, Journal of Digital Imaging, 2021.
+  period: July 2021 to July 2022
+- citation: R. Ashour, M. Abdelkader, J. Dias, N. I. Almoosa, and T. Taha, "Semantic Hazard Labelling and Risk Assessment Mapping During Robot Exploration," IEEE Access, vol. 10, pp. 16337–16349, 2022.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1109/ACCESS.2022.3148544
+- citation: Hassan T, Javed S, Mahmood A, Qaiser T, Werghi N, Rajpoot N. Nucleus classification in histology images using message passing network. Med Image Anal. 2022 Jul;79:102480.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1016/j.media.2022.102480
+- citation: Khan, A.M.; Hassan, T.; Akram, M.U.; Alghamdi, N.S.; Werghi, N. Continual Learning Objective for Analyzing Complex Knowledge Representations. Sensors 2022, 22, 1667.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.3390/s2204166
+- citation: Magalhães SA, Castro L, Moreira G, dos Santos FN, Cunha M, Dias J, Moreira AP. Evaluating the Single-Shot MultiBox Detector and YOLO Deep Learning Models for the Detection of Tomatoes in a Greenhouse. Sensors. 2021; 21(10):3569.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.3390/s21103569
+- citation: Zhang, X., Javed, S., Dias, J., & Werghi, N. "Person Gender Classification on RGB-D Data with Self-JointAttention."IEEEAccess 2021.
+  period: July 2021 to July 2022
+  link: https://ieeexplore.ieee.org/iel7/6287639/9312710/09648357.pdf
+- citation: Ghimire A, Zhang X, Javed S. Robot Person Following in Uniform Crowd Environment[J]. arXiv preprint arXiv:2205.10553, 2022.
+  period: July 2021 to July 2022
+- citation: 'Almeida, L.; Menezes, P.; Dias, J. Telepresence Social Robotics towards Co-Presence: A Review. Appl. Sci. 2022, 12, 5557.'
+  period: July 2021 to July 2022
+  link: https://doi.org/10.3390/app12115557
+- citation: 'S. A. Magalhães, A. P. Moreira, F. Neves dos Santos and J. Dias, "Active perception fruit harvesting robots: a systematic review," Journal of Intelligent & Robotic Systems.'
+  period: July 2021 to July 2022
+- citation: S. Javed, A. Mahmood, J. Dias and N. Werghi, "Multi-level feature fusion for nucleus detection in histology images using correlation filters," 2022.
+  period: July 2021 to July 2022
+  link: https://www.sciencedirect.com/science/article/pii/S0010482522000737
+- citation: S. Javed, A. Mahmood, T. Bouwmans, M. Khonji, J. Dias, L. Seneviratne and N. Werghi, "A Novel Algorithm Based on a Common Subspace Fusion for Visual Object Tracking," 2022.
+  period: July 2021 to July 2022
+  link: https://ieeexplore.ieee.org/document/9723062/
+- citation: 'Rana Azzam, Mohamad Chehadeh, Oussama Abdulhay, Igor Boiko, Yahya Zweiri (2022): Learning to Navigate Through Reinforcement Across the Sim2Real Gap. TechRxiv. Preprint.'
+  period: July 2021 to July 2022
+  link: https://doi.org/10.36227/techrxiv.20138960.v1
+- citation: A. Peringal, M. Chehadeh, R. Azzam, M. Hamandi, I. Boiko and Y. Zweiri, "Design of Dynamics Invariant LSTM for Touch Based Human-UAV Interaction Detection," arXiv:2207.05403, 2022.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.48550/arxiv.2207.05403
+- citation: Taimur Hassan, Zhu Li, Muhammad Usman Akram, Irfan Hussain, Kinda Khalaf, Naoufel Werghi, "Angular Contrastive Distillation Driven Self-Supervised Scanner Independent Screening and Grading of Retinopathy".
+  period: July 2021 to July 2022
+  link: https://www.sciencedirect.com/science/article/pii/S1566253522002548
+- citation: Ramsha Ahmed, Yueyun Chen, Bilal Hassan, Liping Du, Taimur Hassan, Jorge Dias, "Hybrid machine learning-based spectrum sensing and allocation with adaptive congestion-aware modeling in CR-assisted IoV networks".
+  period: July 2021 to July 2022
+  link: https://ieeexplore.ieee.org/document/9845681
+- citation: 'Bilal Hassan, Taimur Hassan, Ramsha Ahmed, Naoufel Werghi, Jorge Dias, "SIPFormer: Segmentation of Multiocular Biometric Traits With Transformers." 26 Dec. 2022.'
+  period: July 2021 to July 2022
+  link: https://ieeexplore.ieee.org/document/9999307
+- citation: R. Azzam, Y. Alkendi, T. Taha, S. Huang, Y. Zweiri, "A Stacked LSTM based Approach for Reducing Semantic Pose Estimation Error", IEEE Transactions on Instrumentation & Measurement, Sep. 2020.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1109/TIM.2020.3031156
+- citation: X.Huang, R. Muthusamy, E. Hasan, Z. Niu, L. Seneviratne, D. Gan, Y. Zweiri, "Neuromorphic Vision Based Contact-Level Classification in Robotic Grasping Applications", Sensors Journal.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.3390/s20174724
+- citation: R. Muthusamy, X. Huang, Y. Zweiri, L. Seneviratne and D. Gan, "Neuromorphic Event-Based Slip Detection and Suppression in Robotic Grasping and Manipulation," in IEEE Access, vol. 8, pp. 153364-153384, August 2020.
+  period: July 2021 to July 2022
+  link: https://explore.openaire.eu/search/publication?pid=10.1109%2Faccess.2020.3017738
+- citation: R. Muthusamy et al., "Neuromorphic Eye-in-Hand Visual Servoing," IEEE Access, vol. 9, pp. 55853-55870, 2021.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1109/ACCESS.2021.3071261
+- citation: Y. Alkendi, L. Seneviratne and Y. Zweiri, "State of the Art in Vision-based Localization Techniques for Autonomous Navigation Systems," IEEE Access.
+  period: July 2021 to July 2022
+  link: https://ieeexplore.ieee.org/document/9438708
+- citation: R. Azzam, F. H. Kong, T. Taha and Y. Zweiri, "Pose-Graph Neural Network Classifier for Global Optimality Prediction in 2D SLAM," IEEE Access.
+  period: July 2021 to July 2022
+  link: https://ieeexplore.ieee.org/document/9443193/
+- citation: Abdur Rosyid and Bashar El-Khasawneh, Multibody Dynamics of Nonsymmetric Planar 3PRR Parallel Manipulator with Fully Flexible Links, Applied Sciences, Vol. 10, Issue 14, 2020.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.3390/app10144816
+- citation: Abdur Rosyid and Bashar El-Khasawneh, Identification of the Dynamic Parameters of a Parallel Kinematics Mechanism with Prismatic Joints by Considering Varying Friction, Applied Sciences, Vol. 10, Issue 14, 2020.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.3390/app10144820
+- citation: S. Javed, A. Mahmood, N. Werghi, K. Benes, and N. Rajpoot, "Multiplex Cellular Communities in Multi-Gigapixel Colorectal Cancer Histology Images for Tissue Phenotyping ", IEEE Transactions on Image Processing, 2020.
+  period: July 2021 to July 2022
+  link: https://pubmed.ncbi.nlm.nih.gov/32966218/
+- citation: S. Javed, J. H. Giraldo, T. Bouwmans, "Graph Moving Object Segmentation", IEEE Transactions on Pattern Analysis and Machine Intelligence, 2020.
+  period: July 2021 to July 2022
+  link: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=34
+- citation: S. Javed, A. Mahmood, N. Rajpoot, J. Dias, and N. Werghi, "Spatially Constrained Context-Aware Hierarchical Deep Correlation Filters for Nucleus Detection in Histology Images", Medical Image Analysis, 2021.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1016/j.media.2021.102104]
+- citation: A. Obaid, I. Elfadel, N. Werghi, "Unsupervised Land-Cover Segmentation Using Accelerated Balanced Deep Embedded Clustering", IEEE Geoscience and Remote Sensing Letters 2021.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1109/LGRS.2021.3079710
+- citation: C. Tortorici, S. Berretti, A. Obeid, N. Werghi, "Convolution operations for relief-pattern retrieval, segmentation and classification on mesh manifolds," Pattern Recognition Letters 2, 2021.
+  period: July 2021 to July 2022
+  link: https://www.sciencedirect.com/science/article/pii/S0167865520304293
+- citation: 'B. Taha, M. Hayat, S. Berretti, D. Hatzinakos, N. Werghi, "Learned 3D Shape Representations Using Fused Geometrically Augmented Images: Application to Facial Expression and Action Units," IEEE Transactions on Circuits and Systems for Video Technology, 2020.'
+  period: July 2021 to July 2022
+  link: https://arxiv.org/abs/1904.04297v1
+- citation: 'E. Thompson, S. Biasotti, A. Giachetti, N. Werghi et al., "SHREC''20 Track: Retrieval of Digital Surfaces with Similar Geometric Reliefs," Computers & Graphics, 2020.'
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1016/j.cag.2020.07.011
+- citation: C. Tortorici, N.l Werghi, S. Berretti, "Representing and analyzing relief patterns using LBP variants on mesh manifold, Pattern Analysis and Applications, 2020.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1007/s10044-020-00920-6
+- citation: N. Medimegh, S.Belaid, M. Atri, N. Werghi, "Statistical 3D watermarking algorithm using non negative matrix factorization", Multimedia Tools and Applications, 2020.
+  period: July 2021 to July 2022
+  link: https://link.springer.com/article/10.1007/s11042-020-09241-6
+- citation: F. Baghaei Naeini; D. Makris; D. Gan; Y. Zweiri; Dynamic-Vision-Based Force Measurements Using Convolutional Recurrent Neural Networks. Sensors, August 2020, 20, 4469.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.3390/s20164469
+- citation: George Thuruthel, T., Renda, F., & Iida, F. (2020). First-Order Dynamic Modeling and Control of Soft Robots. Frontiers in Robotics and AI, 7.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.3389/frobt.2020.00095
+- citation: 'F. Boyer, V. Lebastard, F. Candelier and F. Renda, "Dynamics of Continuum and Soft Robots: A Strain Parameterization Based Approach," in IEEE Transactions on Robotics.'
+  period: July 2021 to July 2022
+  link: https://ieeexplore.ieee.org/document/9272318/
+- citation: M.I. Awad, I. Hussain, S. Ghosh, Y. Zweiri, D. Gan, "A Double-Layered Elbow Exoskeleton Interface with 3-PRR Planar Parallel Mechanism for Axis Self-Alignment", ASME Journal of Mechanisms and Robotics.
+  period: July 2021 to July 2022
+  link: https://doi.org/10.1115/1.4048428
+- citation: Y. Adagolodjo, F. Renda and C. Duriez, "Coupling numerical deformable models in global and reduced coordinates for the simulation of the Direct and the inverse kinematics of Soft Robots," in IEEE Robotics and Automation Letters.
+  period: July 2021 to July 2022
+  link: https://ieeexplore.ieee.org/abstract/document/9362217
+- citation: F. Renda, C. Messer, C. Rucker and F. Boyer, "A Sliding-Rod Variable-Strain Model for Concentric Tube Robots," in IEEE Robotics and Automation Letters, vol. 6, no. 2, pp. 3451-3458, April 2021.
+  period: July 2021 to July 2022
+  link: https://ieeexplore.ieee.org/document/9368976
+- citation: 'C. Armanini, I. Hussain, M. Z. Iqbal, D. Gan, D. Prattichizzo and F. Renda, "Discrete Cosserat Approach for Closed-Chain Soft Robots: Application to the Fin-Ray Finger," in IEEE Transactions on Robotics.'
+  period: July 2021 to July 2022
+  link: https://ieeexplore.ieee.org/document/9442856/
+- citation: M. Wahbah, M. Chehadeh, Y. Zweiri, "Dynamic Based Estimator for UAVs with Real-time Identification Using DNN and the Modified Relay Feedback Test." IEEE Access.
+  period: July 2021 to July 2022
+  link: https://arxiv.org/abs/2106.07299
+- citation: Abdulaziz Y. Alkayas, Mohamad Chehadeh, Abdulla Ayyad, Yahya Zweiri, "Real-time Identification and Tuning of Multirotors Based on Deep Neural Networks for Accurate Trajectory Tracking Under Wind Disturbances." Control Engineering Practice.
+  period: July 2021 to July 2022
+  link: http://arxiv-export3.library.cornell.edu/abs/2106.03459v1
+- citation: Oussama Abdul Hay and Mohamad Chehadeh and Abdulla Ayyad and Mohamad Wahbah and Muhammad Humais and Yahya Zweiri, "Unified Identification and Tuning Approach Using Deep Neural Networks For Visual Servoing Applications", IEEE RA-L.
+  period: July 2021 to July 2022
+  link: https://arxiv.org/abs/2107.01581v1
+- citation: M. S. Zitouni, A. Sluzek and H. Bhaskar, "Towards understanding socio-cognitive behaviors of crowds from visual surveillance data," Multimedia Tools and Applications, vol. 79(3), pp. 1781-1799, 2020.
+  period: July 2019 to June 2020
+- citation: 'F. Outay, B. Taha, H. Chaabani, F Kamoun, N. Werghi, A.U Yasar, "Estimating Ambient Visibility in the Presence of Fog: A Deep Convolutional Neural Network Approach", Personal and Ubiquitous Computing, Elsevier, 2019.'
+  period: July 2019 to June 2020
+  link: https://link.springer.com/article/10.1007/s00779-019-01334-w
+- citation: S. Javed and N. Rajpoot, "Cellular Community Detection for Tissue Phenotyping in Colon Cancer Histology Images," Medical Image Analysis, 2020.
+  period: July 2019 to June 2020
+- citation: 'C. J. Holder and T. P. Breckon, "Learning to Drive: End-to-End Off-Road Path Prediction," IEEE Intelligent Transportation Systems Magazine, 2019.'
+  period: July 2019 to June 2020
+- citation: B G Maciel Pearson, S Akçay, A Atapour-Abarghouei, C J Holder, T P Breckon, Multi-Task Regressionbased Learning for Autonomous Unmanned Aerial Vehicle Flight Control within Unstructured Outdoor Environments, IEEE Robotics and Automation Letters, 2019.
+  period: July 2019 to June 2020
+  link: https://arxiv.org/pdf/1907.08320
+- citation: C J Holder, B Obara, S Ricketts, Convolutional Networks for Appearance Based Recommendation and Visualisation of Mascara Products, Journal of Machine Vision and Applications, 2020.
+  period: July 2019 to June 2020
+  link: https://link.springer.com/article/10.1007/s00138-019-01053-5
+- citation: R. Ashour, T. Taha, J. Dias, L. Seneviratne and N. Almoosa, "Exploration for Objects Mapping Guided by Environment Semantics using UAVs," Remote Sensing, 2020.
+  period: July 2019 to June 2020
+- citation: Dias, Jorge; Lima, Pedro U; Seneviratne, Lakmal; Khatib, Oussama; Tadokoro, Satoshi; Dario, Paolo; Journal of Field Robotics special issue on MBZIRC 2017 Challenges in Autonomous Field Robotics; Journal of Field Robotics;Volume 36,Number 1 Dec. 2018.
+  period: July 2019 to June 2020
+  link: https://onlinelibrary.wiley.com/toc/15564967/2019/36/1
+- citation: 'Portugal, D., Alvito, P., Christodoulou, E. et al., A Study on the Deployment of a Service Robot in an Elderly Care Center, Int J of Soc Robotics (2019) 11: 317.'
+  period: July 2019 to June 2020
+  link: https://doi.org/10.1007/s12369-018-0492-5
+- citation: 'Rebeca Marfil, Jorge Dias, Antonio Bandera, George Azzopardi, Cooperative and Social Robots: Understanding Human Activities and Intentions, Pattern Recognition Letters, Volume 118, 2019,Pages 1-2,ISSN 0167-8655.'
+  period: July 2019 to June 2020
+  link: https://doi.org/10.1016/j.patrec.2018.07.007
+- citation: 'Gonçalo S. Martins, Hend Al Tair, Luís Santos, Jorge Dias, αPOMDP: POMDP-based user-adaptive decision-making for social robots, Pattern Recognition Letters, Volume 118, 2019, Pages 94-103, ISSN 0167-8655.'
+  period: July 2019 to June 2020
+  link: https://doi.org/10.1016/j.patrec.2018.03.011
+- citation: Khonji, Majid; Dias, Jorge; Seneviratne, Lakmal; Risk-Aware Reasoning for Autonomous Vehicles,2019 CoRR abs/1910.02461.
+  period: July 2019 to June 2020
+  link: https://arxiv.org/abs/1910.02461
+- citation: R. Almadhoun, T. Taha, J. Dias, L. Seneviratne and Y. Zweiri, "Coverage Path Planning for Complex Structures Inspection Using Unmanned Aerial Vehicle (UAV)," in Intelligent Robotics and Applications, ICIRA 2019, LNCS vol. 11744. Springer, 2019.
+  period: July 2019 to June 2020
+- citation: Abdulla Ayyad, Mohamad Chehadeh, Mohammad I. Awad, Yahya Zweiri, "Real-time System Identification Using Deep Learning for Linear Processes with Application to Unmanned Aerial Vehicles", IEEE Access, 25 June 2020.
+  period: July 2019 to June 2020
+  link: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9130679
+- citation: 'Almadhoun, R., Taha, T., Seneviratne, L. & Zweiri, Y., A Survey on Multi Robot Coverage Path Planning for 3D Reconstruction and Mapping, SN Appl. Sci. (2019) 1: 20 0872-y.'
+  period: July 2019 to June 2020
+- citation: Mohiuddin, A. Taha, T, Zweiri, Y., Gan, D., "UAV payload transportation via RTDP based optimized velocity profile", MDPI Energies-2019.
+  period: July 2019 to June 2020
+  link: https://www.mdpi.com/1996-1073/12/16/3049
+- citation: 'Awad MI, Hussain I, Gan D, et al. Passive Discrete Variable Stiffness Joint (pDVSJ-II): Modeling, Design, Characterization, and Testing Toward Passive Haptic Interface. ASME. J. Mechanisms Robotics. 2019;11(1):011005-011005-14.'
+  period: July 2019 to June 2020
+  link: https://asmedigitalcollection.asme.org/mechanismsrobotics/article-abstract/11/1/011005/401390
+- citation: 'I. Al-Ali, Y. Zweiri, N. AMoosa, T. Taha, J. Dias and L. Seneviratne, "State of the art in tilt-quadrotors, modelling, control and fault recovery," Proc. IMechE Part C: Journal of Mechanical Engineering Science, 234(2), pp. 474-486, 2020.'
+  period: July 2019 to June 2020
+  link: https://journals.sagepub.com/doi/10.1177/0954406219878741
+- citation: 'Azzam, R., Taha, T., Huang, S., & Zweiri, Y. (2020). Feature-based visual simultaneous localization and mapping: a survey. SN Applied Sciences, 2(2), 1-24.'
+  period: July 2019 to June 2020
+  link: https://link.springer.com/article/10.1007/s42452-020-2001-3
+- citation: Hassanin, H., Alkendi, Y., Elsayed, M., Essa, K., & Zweiri, Y. (2020). Controlling the properties of additively manufactured cellular structures using machine learning approaches. Advanced Engineering Materials.
+  period: July 2019 to June 2020
+  link: https://onlinelibrary.wiley.com/doi/abs/10.1002/adem.201901338
+- citation: Ahmed, A.M.; Duran, O.; Zweiri, Y.; Smith, M. Quantification of Hydrocarbon Abundance in Soils Using Deep Learning with Dropout and Hyperspectral Data. Remote Sens. 2019, 11, 1938.
+  period: July 2019 to June 2020
+  link: https://www.mdpi.com/2072-4292/11/16/1938
+- citation: R. Almadhoun, A. Abduldayem, T. Taha, L. Seneviratne and Y. Zweiri, "Guided Next Best View for 3D Reconstruction of Large Complex Structures," Remote Sensing, 11, 2440, 2019.
+  period: July 2019 to June 2020
+- citation: M. Chehadeh, I. Boiko, "Design of rules for in-flight non-parametric tuning of PID controllers for unmanned aerial vehicles", J. of the Franklin Institute, Vol. 356, No. 1, 2019, pp. 474 – 491.
+  period: July 2019 to June 2020
+  link: https://www.sciencedirect.com/science/article/pii/S0016003218306604
+- citation: D. De Jager, Y. Zweiri and D. Makris, "Real-Time Episodic Memory Construction for Optimal Action Selection in Cognitive Robotics," International Journal of Mechanical and Mechatronics Engineering, vol. 14, no. 1, 2020.
+  period: July 2019 to June 2020
+- citation: 'M. Al-Sharman, D. Murdoch, C. Dongpu, Y. Zweiri, D. Rayside and W. Melek, "A Sensorless State Estimation for a Safety-Oriented Cyber-Physical System in Urban Driving: Deep Learning Approach," IEEE/CAA Journal of Automatica Sinica, May 2020.'
+  period: July 2019 to June 2020
+- citation: 'H. Alfalahi, F. Renda and C. Stefanini, "Concentric Tube Robots for Minimally Invasive Surgery: Current Applications and Future Opportunities," in IEEE Transactions on Medical Robotics and Bionics.'
+  period: July 2019 to June 2020
+  link: https://ieeexplore.ieee.org/document/9112334
+- citation: Abdur Rosyid, Bashar El-Khasawneh, and Anas Alazzam, "Gravity compensation of parallel kinematics mechanism with revolute joints using torsional springs", Mechanics Based Design of Structures and Machines, 48:1, 27-47, 2020.
+  period: July 2019 to June 2020
+  link: https://www.tandfonline.com/doi/full/10.1080/15397734.2019.1619579
+- citation: Abdur Rosyid, Bashar El-Khasawneh, and Anas Alazzam, "External Kinematic Calibration of Hybrid Kinematics Machine Utilizing Lower-DOF Planar Parallel Kinematics Mechanisms". Int. J. Precis. Eng. Manuf. 21, 995-1015, 2020.
+  period: July 2019 to June 2020
+  link: https://doi.org/10.1007/s12541-019-00261-3
+- citation: 'A. Rosyid, B. El-Khasawneh and A. Alazzam, "Review article: Performance measures of parallel kinematics manipulators," Mechanical Sciences, 11, pp. 49-73, 2020.'
+  period: July 2019 to June 2020
+  link: https://doi.org/10.5194/ms-11-49-2020
+- citation: I. Hussain et al., "Design and prototyping soft-rigid tendon-driven modular grippers using interpenetrating phase composites materials," The International Journal of Robotics Research, 2020.
+  period: July 2019 to June 2020
+- citation: I. Hussain, L. Seneviratne et al., "Compliant gripper design, prototyping and modelling using screw theory formulation," The International Journal of Robotics Research, 2020.
+  period: July 2019 to June 2020
+  link: https://journals.sagepub.com/doi/10.1177/0278364920947818
+- citation: F. Renda, C. Armanini, V. Lebastard, F. Candelier and F. Boyer, "A Geometric Variable-Strain Approach for Static Modeling of Soft Manipulators with Tendon and Fluidic Actuation," in IEEE Robotics and Automation Letters, vol. 5, no. 3, pp. 4006-4013, July 2020.
+  period: July 2019 to June 2020
+  link: https://ieeexplore.ieee.org/document/9057619/
+- citation: 'Thuruthel, E Falotico, F Renda, T Flash, C Laschi, Emergence of behavior through morphology: a case study on an octopus inspired manipulator; TG Bioinspiration & Biomimetics 14 (3), 034001.'
+  period: July 2019 to June 2020
+  link: https://iopscience.iop.org/article/10.1088/1748-3190/ab1621/meta
+- citation: 'Romano, Donato; Donati, Elisa; Benelli, Giovanni; Stefanini, Cesare; A review on animal-robot interaction: from bio-hybrid organisms to mixed societies. Biological cybernetics Vol113 Number 3Pages201-225,2019Springer.'
+  period: July 2019 to June 2020
+  link: https://www.researchcollection.ethz.ch/handle/20.500.11850/321270
+- citation: 'A. Mohiuddin, Y. Zweiri, R. Almadhoun, T. Taha, L. Seneviratne, D.M. Gan, "Energy Optimized Multi-UAV Collaborative Transportation through Load Sharing", Transactions of the ASME: Journal of Mechanisms and Robotics, 2020.'
+  period: July 2019 to June 2020
+  link: https://asmedigitalcollection.asme.org/mechanismsrobotics/article/doi/10.1115/1.4046912/1082619/Energy-distribution-in-Dual-UAV-collaborative
+- citation: 'L. Nurahmi, D.M. Gan, "Reconfiguration of a 3-rRPS Metamorphic Parallel Mechanism based on Complete Workspace and Operation Mode Analysis", Transactions of the ASME: Journal of Mechanisms and Robotics, 12(1), 2020, 011002_1-15.'
+  period: July 2019 to June 2020
+  link: https://asmedigitalcollection.asme.org/mechanismsrobotics/article/12/1/011002/975348/Reconfiguration-of-a-3-rR-PS-Metamorphic-Parallel
+- citation: A. Mohiuddin, T. Taha, Y. Zweiri and D. M. Gan, "A Survey on Multi-UAV Collaborative Manipulation," Unmanned Systems, 2020.
+  period: July 2019 to June 2020
+  link: https://doi.org/10.1142/S2301385020500089
+- citation: L. D. Meng, R. J. Kang, D. M. Gan, G. M. Chen, L. S. Chen, D. T. Branson and J. S. Dai, "A mechanically intelligent crawling robot driven by shape memory alloy and compliant bistable mechanism," ASME Journal of Mechanisms and Robotics, 2020.
+  period: July 2019 to June 2020
+  link: https://asmedigitalcollection.asme.org/mechanismsrobotics/article/12/6/061005/1082342/A-Mechanically-Intelligent-Crawling-Robot-Driven
+- citation: W. Ahmed, H. Tariq, N. Rashid, N. Fikree, S. Singh, and D.M. Gan, "An Automated Game- Based Variable-Stiffness Exoskeleton for Hand Rehabilitation", International Journal of Mechanical Engineering and Robotics Research, 9(4), 2020, 603-611.
+  period: July 2019 to June 2020
+  link: https://www.semanticscholar.org/paper/An-Automated-Game-Based-Variable-Stiffness-for-Hand-Ahmed-Tariq/bc39fcdc190fd102311f3da418b35803db2cc61d
+- citation: Renda, Federico;, Francesco Boyer, Frederic; Laschi, Cecilia; Dias, Jorge; Seneviratne, Lakmal; Discrete Cosserat approach for multisection soft manipulator dynamics; IEEE Transactions on Robotics 2018.
+  period: July 2018 to June 2019
+  link: https://ieeexplore.ieee.org/document/8500341
+- citation: 'Klippstein, Helge; Hassanin, Hany; Diaz De Cerio Sanchez, Alejandro; Zweiri, Yahya; Seneviratne, Lakmal;Fused Deposition Modeling for Unmanned Aerial Vehicles (UAVs): A Review, Advanced Engineering Materials 2018.'
+  period: July 2018 to June 2019
+  link: https://onlinelibrary.wiley.com/doi/10.1002/adem.201700552
+- citation: Renda, Federico; Cianchetti, Matteo; Abidi, Haider; Dias, Jorge; Seneviratne, Lakmal; Screw-based modeling of soft manipulators with tendon and fluidic actuation; Journal of Mechanisms and Robotics;Volume 9,Issue 4.
+  period: July 2018 to June 2019
+  link: https://asmedigitalcollection.asme.org/mechanismsrobotics/article/9/4/041012/473158/Screw-Based-Modeling-of-Soft-Manipulators-With
+- citation: Islam, Shafiqul; Liu, Peter X; El Saddik, Abdulmotaleb; Ashour, Reem; Dias, Jorge; Seneviratne, Lakmal D; Artificial and Virtual Impedance Interaction Force Reflection-Based Bilateral Shared Control for Miniature Unmanned Aerial Vehicle, IEEE Transactions on Industrial Electronics 2018.
+  period: July 2018 to June 2019
+  link: https://ieeexplore.ieee.org/document/8258900
+- citation: Khalaf, Kinda; Gan, Dongming; Hemami, Hooshang; Dynamics and control of separable coupled rigid body systems; Robotics and biomimetics,Vol 4,Number 1.
+  period: July 2018 to June 2019
+  link: https://www.springerprofessional.de/en/dynamics-and-control-of-separable-coupled-rigid-body-systems/15215598
+- citation: Singh, Padmini; Agrawal, Pooja; Karki, Hamad; Shukla, Amit; Verma, Nishchal Kumar; Behera, Laxmidhar; Vision based Guidance and Switching based Sliding Mode Controller for a Mobile Robot in the Cyber Physical Framework; 2018 IEEE Transactions on Industrial Informatics.
+  period: July 2018 to June 2019
+  link: https://ieeexplore.ieee.org/document/8458436
+- citation: Shukla, Amit; Karki, Hamad; Behera, Laxmidhar; Jamshidi, Mo M; Teleoperation by Using Nonisomorphic Mechanisms in the Master–Slave Configuration for Speed Control; IEEE Systems Journal;Volume 12,Number 2, 1369-1380.
+  period: July 2018 to June 2019
+  link: https://ieeexplore.ieee.org/document/7458811
+- citation: Hussain, Irfan; Renda, Federico; Iqbal, Zubair; Malvezzi, Monica; Salvietti, Gionata; Seneviratne, Lakmal; Gan, Dongming; Prattichizzo, Domenico; Modeling and Prototyping of an Underactuated Gripper Exploiting Joint Compliance and Modularity; IEEE Robotics and Automation Letters 2018; Volume 3,Issue 4.
+  period: July 2018 to June 2019
+  link: https://ieeexplore.ieee.org/document/8378053
+- citation: Galatas, Athanasios; Hassanin, Hany; Zweiri, Yahya; Seneviratne, Lakmal; Additive Manufactured Sandwich Composite/ABS Parts for Unmanned Aerial Vehicle Applications; IEEE Robotics and Automation Letters 2018.
+  period: July 2018 to June 2019
+  link: https://www.mdpi.com/2073-4360/10/11/1262
+- citation: Nair, Ranjith Ravindranathan; Karki, Hamad; Shukla, Amit; Behera, Laxmidhar; Jamshidi, Mo; Fault-tolerant formation control of nonholonomic robots using fast adaptive gain nonsingular terminal sliding mode control; IEEE Systems Journal 2018.
+  period: July 2018 to June 2019
+  link: https://ieeexplore.ieee.org/document/8293786
+- citation: 'G. Martins, L. Santos e J. Dias, User-Adaptive Interaction in Social Robots: A Survey Focusing on Non-Physical Interaction, International Journal of Social Robotics (SORO), Springer 2018.'
+  period: July 2018 to June 2019
+  link: https://doi.org/10.1007/s12369-018-0485-4
+- citation: I. Hussain, A. Albalasie, M. I. Awad, L. Seneviratne, D. M. Gan, "Modeling, Control and Numerical Simulations of a Novel Binary-Controlled Variable Stiffness Actuator (BcVSA)", Frontiers in Robotics and AI, 2018.
+  period: July 2018 to June 2019
+  link: https://www.frontiersin.org/articles/10.3389/frobt.2018.00068/text
+- citation: 'G. Martins, L. Santos and J. Dias, "BUM: Bayesian User Model for Distributed Learning of User Characteristics from Heterogeneous Information," IEEE Transactions on Cognitive and Developmental Systems.'
+  period: July 2018 to June 2019
+  link: https://doi.org/10.1109/TCDS.2018.2878451
+- citation: 'João Quintas, Goncalo S. Martins, Luis Santos, Paulo Menezes, and Jorge Dias, "Toward a Context-Aware Human-Robot Interaction Framework Based on Cognitive Development, IEEE Transactions on Systems, Man and Cybernetics: Systems,2018 (in publication).'
+  period: July 2018 to June 2019
+  link: https://doi.org/10.1109/TSMC.2018.2833384
+- citation: A. Bandera, J. Dias, M. Vincze and L. J. Manso, "Special issue on cognitive robotics," Springer, 2018.
+  period: July 2018 to June 2019
+  link: https://doi.org/10.1007/s10339-018-0863-8
+- citation: T. Al Khawli, H. Bendemra, M. Anwar, D. Swart and J. Dias, "Introducing data analytics to the robotic drilling process," Industrial Robot, vol. 45, no. 3, pp. 371-378, 2018.
+  period: July 2018 to June 2019
+  link: https://doi.org/10.1108/IR-01-2018-0018
+- citation: A Bin Junaid, A Diaz De Cerio Sanchez, N. Vitzilaios, Y. Zweiri, Design and Implementation of a Dual-Axis Tilting Quadcopter, Robotics, 2018.
+  period: July 2018 to June 2019
+- citation: Awad, Mohammad I; Gan, Dongming; Hussain, Irfan; Stefanini, Cesare; Khalaf, Kinda; Zweiri, Yahya; Dias, Jorge; Seneviratne, Lakmal; Design of a novel Passive Binary-Controlled Variable Stiffness Joint (BpVSJ) towards passive haptic interface application; IEEE Access 2018.
+  period: July 2018 to June 2019
+- citation: M. Al-Sharman, B. J. Emran, M. A. Jaradat, H. Najjaran, R. Al-Husari and Y. Zweiri, "Precision Landing Using an Adaptive Fuzzy Multi-Sensor Data Fusion Architecture," Applied Soft Computing, 2018.
+  period: July 2018 to June 2019
+- citation: A. Abdellatif, S. Alfayad, A.-C. Hildebrandt, F. B. Ouezdou, N. Mechbal and Y. Zweiri, "Development of a new hydraulic ankle for HYDROID humanoid robot," Journal of Intelligent & Robotic Systems, 2018.
+  period: July 2018 to June 2019
+- citation: A. Rigi, F. Baghaei Naeini, D. Makris, Y. Zweiri. A Novel Event-Based Incipient Slip Detection Using Dynamic Active-Pixel Vision Sensor (DAVIS). Sensors, Vol. 18, Issue 8, 2018.
+  period: July 2018 to June 2019
+  link: https://www.semanticscholar.org/paper/A-Novel-Event-Based-Incipient-Slip-Detection-Using-Rigi-Naeini/6f95dab60473c4da272f61a0e5f32b862b63cb2e
+- citation: N. Medimegh, S. Belaid, M. Atri, N. Werghi, "3D mesh watermarking using salient points", Multimedia Tools and Applications, 2018.
+  period: July 2018 to June 2019
+  link: https://link.springer.com/article/10.1007/s11042-018-6252-6
+- citation: R. Alkadi, F. Taher, A. El-Baz, N. Werghi, "A Deep Learning-Based Approach for the Detection and Localization of Prostate Cancer in T2 Magnetic Resonance Images", Journal of digital imaging, pp.1-15, 2018.
+  period: July 2018 to June 2019
+- citation: 'A. Sluzek, Scale-Insensitive MSER Features: A Promising Tool for Meaningful Segmentation of Images, in: Kwaśnicka H., Jain L. (eds) Bridging the Semantic Gap in Image and Video Analysis. Intelligent Systems Reference Library, vol 145. Springer, Cham, pp 31-50, 2018.'
+  period: July 2018 to June 2019
+  link: https://link.springer.com/chapter/10.1007/978-3-319-73891-8_3
+- citation: 'A. Sluzek, H. Saleh, B. Mohammad, M. Al-Qutayri, M. Ismail, MSER-in-Chip: An Efficient Vision Tool for IoT Devices, in: Elfadel, I.M., Ismail, M. (eds) The IoT Physical Layer. Springer, Cham, pp 245-259, Sept. 2018 (online).'
+  period: July 2018 to June 2019
+  link: https://link.springer.com/chapter/10.1007/978-3-319-93100-5_14
+- citation: S. Al Shizawi, S. Shakya, A. Sluzek, R. Ainslie and G. Owusu, "Predicting Fluid Work Demand in Service Organizations Using AI Techniques," in Artificial Intelligence XXXV, LNCS vol. 11311, pp. 266-276, 2018.
+  period: July 2018 to June 2019
+  link: https://doi.org/10.1007/978-3-030-04191-5_24
+- citation: 'Y. Liu, B. S. Lee, D. Rajan, A. Sluzek and M. McKeown, "CamType: Assistive Text Entry Using Gaze with an Off-the-shelf Webcam," Machine Vision and Applications.'
+  period: July 2018 to June 2019
+  link: https://link.springer.com/article/10.1007/s00138-018-00997-4
+- citation: Rosyid, Abdur, El-Khasawneh, Bashar, and Alazzam, Anas, "Genetic and Hybrid Algorithms for Optimization of Non-singular 3PRR Planar Parallel Kinematics Mechanism for Machining Application", Robotica, (2018) 1-26.
+  period: July 2018 to June 2019
+  link: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9ADD249E023BE34A7D3E7955935D59EC/S0263574718000152a.pdf/genetic_and_hybrid_algorithms_for_optimization_of_nonsingular_3prr_planar_parallel_kinematics_mechanism_for_machining_application.pdf
+- citation: 'M. K. Al-Sharman, Y. Zweiri, M. A. Jaradat, R. Al-Husari, D. M. Gan, and L. Seneviratne, "Deep Learning-Based Neural Network Training for State Estimation Enhancement: Application to Attitude Estimation", IEEE Transactions on Instrumentation and Measurement, 2019.'
+  period: July 2018 to June 2019
+  link: https://www.semanticscholar.org/paper/Deep-Learning-Based-Neural-Network-Training-for-to-Al-Sharman-Zweiri/a3aa99c4c27d5d2b2cfe84bf0acccb5b1adcc203
+- citation: Sajid Javed, Naoufel Werghi, and Jorge Dias, Robust Structural Low-Rank Tracking; IEEE Transactions on Image Processing, June 2019.
+  period: July 2018 to June 2019
+  link: https://ieeexplore.ieee.org/abstract/document/8995776/
+- citation: Hussain, Awad Mohammad I. Alblaisi, Ahmad, Gan, Dongming "Modeling, Identification, and Control of a Discrete Variable Stiffness Actuator (DVSA)".
+  period: July 2018 to June 2019
+  link: https://www.mdpi.com/2076-0825/8/3/50/htm
+- citation: Konoiko, A., Kadhem, A., Saiful, I., Ghorbanian, N., Zweiri, Y., & Sahinkaya, M. N. (2019). Deep learning framework for controlling an active suspension system. Journal of Vibration and Control.
+  period: July 2018 to June 2019
+  link: https://doi.org/10.1177/1077546319853070
+- citation: F. B. Naeini, Alali, A, Al-Husari, R, Rigi, A, AlSharman, M, Makris, D, Zweiri, Y "A Novel Dynamic-Vision-Based Approach for Tactile Sensing Applications," in IEEE Transactions on Instrumentation and Measurement.
+  period: July 2018 to June 2019
+  link: https://ieeexplore.ieee.org/abstract/document/8723387/
+- citation: Gan, Dongming; Tsagarakis, Nikos G; Dai, Jian S; Caldwell, Darwin G; Seneviratne, Lakmal; Stiffness design for a spatial three degrees of freedom serial compliant manipulator based on impact configuration, Journal of Mechanisms and Robotics,Volume 5,Number 1,Page 11002.
+  period: July 2018 to June 2019
+  link: https://asmedigitalcollection.asme.org/mechanismsrobotics/article/5/1/011002/377217/Stiffness-Design-for-a-Spatial-Three-Degrees-of
+- citation: T. G. Thuruthel, E. Falotico, F. Renda and C. Laschi, "Model-Based Reinforcement Learning for Closed-Loop Dynamic Control of Soft Robotic Manipulators," in IEEE Transactions on Robotics, vol. 35, no. 1, pp. 124-134, Feb. 2019.
+  period: July 2018 to June 2019
+  link: https://ieeexplore.ieee.org/document/8531756
+- citation: 'Anwar, Muddasar; Khawli, Toufik Al; Hussain, Irfan; Gan, Dongming; Renda, Federico; Modeling and prototyping of a soft closed-chain modular gripper; Industrial Robot: the international journal of robotics research and application.'
+  period: July 2018 to June 2019
+  link: https://www.emerald.com/insight/content/doi/10.1108/IR-09-2018-0180/full/html
+books:
+- citation: 'A. Alansari and I. Boiko, "Chattering-Free Variable-Structure PD for Satellite Attitude Control: Theory, Tuning, and Experimental Validation," in Sliding-Mode, Variable-Structure and Discontinuous Control Systems. Springer, accepted for publication.'
+- citation: A. Rehan, I. Boiko and Y. Zweiri, "Autotuning of PID controller using Shapes of Self-excited oscillations with Neural Networks based Classification of Shapes," in Sliding-Mode, Variable-Structure and Discontinuous Control Systems. Springer, accepted for publication.
+- citation: V. Sudevan and J. Dias, "Neuromorphic Computing for the Underwater Domain," in An Introduction to Marine Robotics. Springer, accepted for publication.
+- citation: 'M. Salman, M. Ud Din and I. Hussain, "CLIP-LLM: A framework for autonomous plant disease management in greenhouse," in Proc. 22nd Int. Conf. Informatics in Control, Automation and Robotics (ICINCO), vol. 2. SciTePress, 2025, pp. 202–210.'
+  link: https://doi.org/10.5220/0013674200003982
+- citation: 'M. Al Radi, H. Karki, N. Werghi, S. Javed and J. Dias, "Autonomous inspection of flare stacks using an unmanned aerial system," in Unmanned Aerial Vehicles Applications: Challenges and Trends (Synthesis Lectures on Intelligent Technologies), M. Abdelkader and A. Koubaa, Eds. Cham, Switzerland: Springer, 2023.'
+  link: https://doi.org/10.1007/978-3-031-32037-8_6
+- citation: J. Dias and J. Sequeira, "Aging support with socially assistive robots," in Aging, P. J. Oliveira and J. O. Malva, Eds. Academic Press, 2023, ch. 24, pp. 603–624.
+  link: https://doi.org/10.1016/B978-0-12-823761-8.00010-0
+- citation: 'H. Hassanin, P. Bidare, Y. Zweiri and K. Essa, "Parts design and process optimization," in Applications of Artificial Intelligence in Additive Manufacturing, S. Salunkhe, H. M. A. M. Hussein and J. P. Davim, Eds. Hershey, PA, USA: IGI Global, 2022, pp. 25–49.'
+  link: https://doi.org/10.4018/978-1-7998-8516-0.ch002
+- citation: 'I. Hussain and D. Prattichizzo, Augmenting Human Manipulation Abilities with Supernumerary Robotic Limbs (Biosystems & Biorobotics, vol. 26). Cham, Switzerland: Springer, 2020. (Book).'
+  link: https://doi.org/10.1007/978-3-030-52002-1
+- citation: 'F. Renda, F. Giorgio-Serchi, F. Boyer, C. Laschi, J. Dias and L. Seneviratne, "A multi-soft-body dynamic model for underwater soft robots," in Robotics Research (Springer Proceedings in Advanced Robotics, vol. 2), A. Bicchi and W. Burgard, Eds. Cham, Switzerland: Springer, 2018, pp. 143–160.'
+  link: https://doi.org/10.1007/978-3-319-51532-8_9

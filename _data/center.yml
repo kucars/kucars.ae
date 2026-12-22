@@ -3,8 +3,8 @@ short_name: KUCARS
 university_name: Khalifa University
 kicker: Khalifa University Research Center
 hero_heading:
-  - Center for Autonomous
-  - Robotic Systems
+- Center for Autonomous
+- Robotic Systems
 logo: /assets/images/ku-logo.png
 footer_logo: /assets/images/ku-logo-white.png
 banner_logo: /assets/images/kucars-banner-logo-header.jpg
@@ -13,26 +13,61 @@ logo_full: /assets/images/ku-logo-full.png
 hero_image: /assets/images/kucars-hero.jpg
 facility_image: /assets/images/facilities/home-facilities.png
 news_default_image: /assets/images/news/default.jpg
-summary: AI-driven robotics research for autonomous cars, aerial systems, marine robotics, industrial manipulators, and intelligent systems that operate in complex real-world environments.
+summary: We build robots that work in water, in the air, on the road and among people, and test them in our own laboratories in Abu Dhabi.
 research_direction:
   kicker: Research Direction
   heading: Robots that perceive, learn, reason, and act in the real world.
-  body: KUCARS advances autonomous robotic systems for transport, infrastructure inspection, ocean exploration, agriculture, and industrial manipulation. The center focuses on autonomy in unstructured environments, embodied AI, perception, prediction, planning, and safe physical interaction.
+  body: KUCARS advances the science and engineering of autonomous robotic systems. We study how a robot can turn uncertain measurements into useful action when the environment, the task or its own body is changing, across autonomous mobility, aerial systems, marine inspection, soft robotics, manufacturing, agriculture and conservation.
 facilities_teaser:
   kicker: Facilities
-  heading: Laboratories built for fielded robotics.
-  body: KUCARS facilities support autonomous cars, marine robotics, computer vision, aerial robotics, manufacturing robotics, and industrial robotic manipulation.
+  heading: Spaces for integration, controlled experiments and demonstrations.
+  body: Twelve laboratories and test spaces, including a wave and current pool, indoor and outdoor drone facilities, autonomous vehicle labs, a humanoid arena and agricultural robotics labs on campus and with Silal.
 focus:
-  - Autonomous transport
-  - Infrastructure inspection
-  - Ocean exploration
-  - Desert agriculture
+- Autonomous mobility
+- Marine inspection
+- Agricultural robotics
+- Conservation
 metrics:
-  - value: 4
-    label: Embodied AI themes
-  - value: 6
-    label: Research facilities
-  - value: 80+
-    label: Researchers and students
-  - value: 15+
-    label: Partner institutions
+- value: 2012
+  label: Robotics Institute established
+- value: 4
+  label: Research themes
+- value: 12
+  label: Laboratories and test spaces
+- value: 18
+  label: Faculty members
+statement: KUCARS brings perception, learning and decision-making together with robot design and control, so robots can operate reliably, safely and adaptively in the physical world.
+facts:
+- value: 2012
+  label: established as the Robotics Institute
+- value: 18
+  label: faculty members
+- value: 32
+  label: PhD students
+- value: 12
+  label: laboratories and test spaces
+university_url: https://www.ku.ac.ae/
+share_image: /assets/images/banners/greenhouse-robot.jpg
+address:
+- Khalifa University
+- PO Box 127788
+- Abu Dhabi, United Arab Emirates
+contact:
+  name: Dr. Irfan Hussain
+  role: Acting Director
+  email: irfan.hussain@ku.ac.ae
+  topics: Marine inspection, agricultural robotics, tactile sensing and conservation technologies
+home_facilities:
+  heading: Twelve places to build and test
+  text: A wave pool, flight areas, a vehicle workshop, a football pitch for humanoids and laboratories for robots that see, grasp and grow.
+  button: See all 12 facilities
+  show:
+  - Marine Robotics Pool
+  - Autonomous Vehicles Lab (B)
+  - Indoor Drone Testing Lab
+  - Humanoids Lab
+  - Agri-Robotics Lab
+  - Outdoor Drone Testing Area
+visit:
+  heading: Work with our laboratories
+  text: We welcome joint research, technology trials and student projects from universities, companies and government.

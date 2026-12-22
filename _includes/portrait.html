@@ -1,0 +1,6 @@
+<li class="portrait">
+  <img src="{{ include.p.photo | relative_url }}" alt="{{ include.p.name }}" loading="lazy" width="480" height="480">
+  <h3>{% if include.p.profile %}<a href="{{ include.p.profile }}">{{ include.p.name }}</a>{% else %}{{ include.p.name }}{% endif %}</h3>
+  <p>{{ include.p.role }}</p>
+  {% if include.p.unit %}<p class="muted">{{ include.p.unit }}</p>{% endif %}
+</li>

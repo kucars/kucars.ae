@@ -1,25 +1,9 @@
 ---
 layout: default
 ---
-
-<header class="page-hero page-hero--article">
-  <div class="wrap page-hero__inner">
-    {% assign display_source = page.source | default: site.data.center.short_name %}
-    {% if display_source == "Khalifa University" %}
-      {% assign display_source = site.data.center.short_name %}
-    {% endif %}
-    <p class="eyebrow">{{ display_source }}</p>
-    <h1>{{ page.title }}</h1>
-    <p>
-      {% if page.date %}{{ page.date | date: "%-d %B %Y" }}{% endif %}
-    </p>
-  </div>
-</header>
-
-<article class="section wrap prose article-content">
-  {% include news-image.html image=page.image %}
-  {% if page.summary %}
-    <p class="lead">{{ page.summary }}</p>
-  {% endif %}
+{% capture when %}{{ page.date | date: "%-d %B %Y" }}{% if page.source and page.source != "Khalifa University" %}, {{ page.source }}{% endif %}{% endcapture %}
+{% include page-hero.html title=page.title intro=when parent="News" parent_url="/news/" %}
+<article class="wrap section section--last prose prose--article">
+  {% if page.image %}<figure><img src="{{ page.image | relative_url }}" alt=""></figure>{% endif %}
   {{ content }}
 </article>

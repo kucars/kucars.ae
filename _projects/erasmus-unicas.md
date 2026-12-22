@@ -1,7 +1,7 @@
 ---
 title: Erasmus+ UNICAS Partnership
-theme: marine-robotics
-order: 99
+theme: embodied-ai-collaborative-robotics
+order: 18
 subtitle: Mobility Program with University of Cassino and Southern Lazio
 summary: International academic exchange between UNICAS (Italy) and Khalifa University fostering cross-cultural research collaboration.
 type: partnership

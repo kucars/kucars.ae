@@ -1,19 +1,40 @@
 ---
 layout: default
 ---
+{% assign d = site.data.people %}
+{% include page-hero.html title=page.title intro=page.intro %}
+<nav class="subnav" aria-label="On this page"><div class="wrap"><a href="#faculty">Faculty</a><a href="#researchers">Researchers and engineers</a><a href="#students">PhD students</a><a href="#alumni">Alumni</a></div></nav>
 
-<header class="page-hero">
-  <div class="wrap page-hero__inner">
-    <p class="eyebrow">{{ site.data.center.short_name }}</p>
-    <h1>{{ page.title }}</h1>
-    {% if page.intro %}
-      <p>{{ page.intro }}</p>
-    {% endif %}
+{% assign lead = d.leadership.people | first %}
+<section class="wrap section director">
+  <img src="{{ lead.photo | relative_url }}" alt="{{ lead.name }}" width="480" height="480">
+  <div>
+    <h2>{{ lead.name }}</h2>
+    <p class="statement">{{ lead.heading }}</p>
+    <p>{{ lead.summary }}</p>
+    <p><a href="{{ lead.profile }}">Khalifa University profile</a></p>
   </div>
-</header>
+</section>
 
-{% include people-nav.html groups=page.people_groups %}
+<section class="wrap section" id="faculty">
+  <h2>Faculty</h2>
+  <ul class="portraits">{% for p in d.faculty.people %}{% include portrait.html p=p %}{% endfor %}</ul>
+</section>
 
-<article class="section wrap">
-  {{ content }}
-</article>
+<section class="wrap section" id="researchers">
+  <h2>Researchers and engineers</h2>
+  <ul class="portraits">{% for p in d.researchers.people %}{% if p.photo %}{% include portrait.html p=p %}{% endif %}{% endfor %}</ul>
+  <ul class="names">{% for p in d.researchers.people %}{% unless p.photo %}<li><strong>{{ p.name }}</strong><span>{{ p.role }}</span></li>{% endunless %}{% endfor %}</ul>
+</section>
+
+<section class="wrap section" id="students">
+  <h2>PhD students</h2>
+  <ul class="portraits portraits--small">{% for p in d.students.people %}{% if p.photo %}<li class="portrait"><img src="{{ p.photo | relative_url }}" alt="{{ p.name }}" loading="lazy" width="480" height="480"><h3>{{ p.name }}</h3></li>{% endif %}{% endfor %}</ul>
+  <ul class="names">{% for p in d.students.people %}{% unless p.photo %}<li><strong>{{ p.name }}</strong></li>{% endunless %}{% endfor %}</ul>
+</section>
+
+<section class="wrap section section--last" id="alumni">
+  <h2>Alumni and former staff</h2>
+  <ul class="portraits">{% for p in d.alumni.people %}{% if p.photo %}{% include portrait.html p=p %}{% endif %}{% endfor %}</ul>
+  <ul class="names">{% for p in d.alumni.people %}{% unless p.photo %}<li><strong>{{ p.name }}</strong><span>{{ p.role }}</span>{% if p.unit %}<span>{{ p.unit }}</span>{% endif %}</li>{% endunless %}{% endfor %}</ul>
+</section>

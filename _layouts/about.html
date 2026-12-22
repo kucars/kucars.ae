@@ -1,0 +1,43 @@
+---
+layout: default
+---
+{% assign a = site.data.about %}
+<header class="cover">
+  <div class="cover__text"><h1>{{ page.title }}</h1><p>{{ page.intro }}</p></div>
+  <div class="cover__photos">
+    {% for i in a.photos %}<img src="{{ i.image | relative_url }}" alt="{{ i.alt }}">
+    {% endfor %}
+  </div>
+</header>
+
+<section class="wrap section story">
+  <h2>Our story</h2>
+  <div>{% for p in a.story %}<p>{{ p }}</p>{% endfor %}</div>
+</section>
+
+<section class="panels">
+  <div class="panel panel--navy"><h2>Vision</h2><p>{{ a.vision }}</p></div>
+  <div class="panel panel--blue"><h2>Mission</h2><p>{{ a.mission }}</p></div>
+</section>
+
+<section class="wrap section">
+  <h2>What we set out to do</h2>
+  <div class="objectives">{% for o in a.objectives %}<div><h3>{{ o.title }}</h3><p>{{ o.text }}</p></div>{% endfor %}</div>
+</section>
+
+<section class="wrap section">
+  <h2>Milestones</h2>
+  <ol class="timeline">{% for t in a.timeline %}<li><strong>{{ t.year }}</strong>{% for i in t.items %}<p>{{ i }}</p>{% endfor %}</li>{% endfor %}</ol>
+</section>
+
+<section class="wrap section">
+  <h2>Start-ups from our research</h2>
+  <ul class="rows">{% for u in a.startups %}<li>{% if u.link %}<a href="{{ u.link | relative_url }}">{{ u.name }}</a>{% else %}<strong>{{ u.name }}</strong>{% endif %}<span>{{ u.text }}</span></li>{% endfor %}</ul>
+</section>
+
+<section class="wrap section section--last">
+  <div class="pair">
+    {% for i in a.doors %}<a class="door" href="{{ i.url | relative_url }}"><img src="{{ i.image | relative_url }}" alt="" loading="lazy"><span>{{ i.title }}</span></a>
+    {% endfor %}
+  </div>
+</section>

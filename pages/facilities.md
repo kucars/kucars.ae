@@ -2,7 +2,14 @@
 title: Facilities
 nav_label: Facilities
 permalink: /facilities/
-intro: KUCARS facilities support research across autonomous cars, marine robotics, aerial robotics, computer vision, and industrial robotics.
+layout: facilities
+intro: Twelve laboratories and test spaces for integration, controlled experiments and demonstrations.
 ---
 
+{% include robots-at-work.html %}
+
+<h2>Our laboratories</h2>
+
 {% include facilities.html %}
+
+{% include visit.html %}

@@ -1,16 +1,19 @@
 ---
-title: Coral Reef Inspection
-theme: marine-robotics
+title: Robotic coral reef monitoring
+theme: intelligent-industrial-field-robotics
 order: 12
-subtitle: Autonomous Coral Reef Inspection
-summary: Marine robot capabilities for reef ecology monitoring with improved spatial and temporal resolution.
+subtitle: R&D, Autonomous Coral Reef Inspection
+summary: Robotic surveys and calibrated image analysis for coral-condition assessment; Coral-CRCA maps bleaching grades from segmented imagery.
 team:
   pi:
-    name: Lakmal Seneviratne
+    name: Irfan Hussain
   co_investigators:
-    - name: Irfan Hussain
+  - name: Lakmal Seneviratne
 sponsors:
-  - ENEC
+- ENEC
+images:
+- src: /assets/images/research/marine-robotics/coral-monitoring-pool.jpg
+- src: /assets/images/research/marine-robotics/rov-coral-pool.jpg
 ---
 
 Coral reefs are important indicators of marine ecology health under threat from global warming, pollution, and human activity. This project extends marine robot capabilities to monitor reefs with better spatial and temporal ranges and resolutions than traditional human diver observation.

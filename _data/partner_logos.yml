@@ -1,0 +1,45 @@
+- title: Industry, government and funding partners
+  partners:
+  - name: Silal
+    logo: /assets/images/partners/silal-innovation-oasis.png
+  - name: Abu Dhabi Agriculture and Food Safety Authority (ADAFSA)
+    logo: /assets/images/partners/adafsa.png
+  - name: Dubai Future Labs
+    logo: /assets/images/partners/dubai-future-labs.png
+  - name: Technology Innovation Institute
+    logo: /assets/images/partners/technology-innovation-institute.png
+  - name: Emirates Nuclear Energy Corporation
+    logo: /assets/images/partners/enec.png
+  - name: ASPIRE
+    logo: /assets/images/partners/aspire.png
+  - name: International Fund for Houbara Conservation
+    logo: /assets/images/partners/ifhc.png
+  - name: Reneco
+    logo: /assets/images/partners/reneco.png
+  - name: Strata, a Mubadala company
+    logo: /assets/images/partners/strata.png
+  - name: National Center of Meteorology
+    logo: /assets/images/partners/national-center-of-meteorology.png
+  - name: Bayanat
+    logo: /assets/images/partners/bayanat.png
+  - name: Abu Dhabi Police
+    logo: /assets/images/partners/abu-dhabi-police.png
+  - name: Integrated Transport Centre, Abu Dhabi
+  - name: Intel
+  - name: Office of Naval Research Global
+  - name: Terry Fox Foundation
+- title: Academic collaborators
+  partners:
+  - name: Stanford University
+    logo: /assets/images/partners/stanford-university.png
+  - name: Beijing Institute of Technology
+    logo: /assets/images/partners/beijing-institute-of-technology.png
+  - name: Qatar University
+    logo: /assets/images/partners/qatar-university.png
+  - name: Skoltech
+    logo: /assets/images/partners/skoltech.png
+  - name: Chalmers University of Technology
+  - name: NYU
+  - name: University of Belgrade
+  - name: University of Edinburgh
+  - name: University of Tokyo

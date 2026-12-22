@@ -1,23 +1,23 @@
 ---
 title: MSAP
-theme: autonomous-vehicles
-order: 1
+theme: autonomous-multi-robot-systems
+order: 2
 subtitle: Multi-robot Symbiotic Autonomy Platform for Next-generation Cities and Smart Communities
-summary: "A proof-of-concept multi-robot platform for risk-aware navigation, autonomous package delivery, preference-aware mobility, integrated perception, smart patrolling, and an API for future campus applications."
+summary: 'Risk-aware coordination of mobile robots for campus services: passenger mobility, package delivery, shared perception and facility monitoring.'
 team:
   pi:
     name: Khaled ElBassioni
     role: Full Professor
     dept: EECS
   co_investigators:
-    - name: Majid Khonji
-      role: Assistant Professor
-      dept: EECS
-      email: "majid.khonji@ku.ac.ae"
+  - name: Majid Khonji
+    role: Assistant Professor
+    dept: EECS
+    email: majid.khonji@ku.ac.ae
+video: https://www.youtube.com/embed/leuWJc1BwDA
 images:
-  - src: /assets/images/research/autonomous-vehicles/avlab-msap-hero.png
-    caption: Khalifa University Autonomous Vehicles Lab platform at exhibition
-video: "https://www.youtube.com/embed/leuWJc1BwDA"
+- src: /assets/images/research/autonomous-vehicles/avlab-msap-hero.png
+  caption: Khalifa University Autonomous Vehicles Lab platform at exhibition
 ---
 
 In this project, reasoning under both aleatoric and epistemic uncertainty, we seek to design a proof-of-concept Multi-robot Symbiotic Autonomy Platform (MSAP) and synthesize provably efficient controllers and algorithms for safety-critical applications in transportation and last-mile logistics.

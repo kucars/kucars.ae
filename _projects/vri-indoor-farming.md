@@ -1,18 +1,18 @@
 ---
 title: VRI Indoor Farming
-theme: industrial-robotics
-order: 3
+theme: intelligent-industrial-field-robotics
+order: 9
 subtitle: AI-driven Robotics for Greenhouse and Indoor Farming
-summary: AI-based localization and robot-assisted harvesting for sustainable indoor agriculture.
+summary: Connects AI-based localisation, crop-growth modelling and robot-assisted harvesting.
 team:
   pi:
-    name: Lakmal Seneviratne
+    name: Irfan Hussain
   co_investigators:
-    - name: Irfan Hussain
+  - name: Lakmal Seneviratne
 sponsors:
-  - ASPIRE
+- ASPIRE
 images:
-  - src: /assets/images/research/industrial-robotics/the4-fig3.png
+- src: /assets/images/banners/about-agriculture.jpg
 ---
 
 This project focuses on AI-based localization and robot-assisted harvesting for indoor farming, with real-time monitoring and crop growth models optimized for local conditions. The aim is a high-quality, cost-effective agricultural solution prioritizing sustainability and yield efficiency.

@@ -1,0 +1,25 @@
+# Pictures at the top of the Facilities page, in this order. The first is shown widest.
+- title: Marine robotics
+  image: /assets/images/banners/facilities-cover.jpg
+  alt: Dr. Jacob George explaining coral reef robotics to students in the lab
+  url: /research/intelligent-industrial-field-robotics/
+- title: Soft robotics
+  image: /assets/images/research/soft-robotics/zodiaq-swimming.jpg
+  alt: ZodiAq soft underwater drone with twelve blue arms
+  url: /research/embodied-ai-collaborative-robotics/
+- title: Humanoids
+  image: /assets/images/banners/robot-humanoids.jpg
+  alt: Humanoid robots playing football
+  url: /research/embodied-ai-collaborative-robotics/
+- title: Aerial robotics
+  image: /assets/images/banners/robot-drone.jpg
+  alt: Six-rotor drone carrying a payload
+  url: /research/autonomous-multi-robot-systems/
+- title: Autonomous vehicles
+  image: /assets/images/banners/robot-vehicle.jpg
+  alt: Khalifa University autonomous research vehicle
+  url: /research/autonomous-multi-robot-systems/
+- title: Agricultural robotics
+  image: /assets/images/banners/robot-greenhouse.jpg
+  alt: Mobile humanoid robot between tomato plants
+  url: /research/intelligent-industrial-field-robotics/

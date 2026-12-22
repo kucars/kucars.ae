@@ -1,18 +1,16 @@
 ---
-title: Underwater Swarm Robotics
-theme: marine-robotics
-order: 5
-subtitle: Heterogeneous Swarm of Underwater Autonomous Vehicles
-summary: A school of 30 hybrid underwater robotic fishes with distributed sensing and communication.
+title: H-SURF
+theme: embodied-ai-collaborative-robotics
+order: 3
+subtitle: Technology Innovation Institute
+summary: Five bio-inspired robotic fish investigate cooperative underwater observation, with decentralised control and acoustic and optical communication.
 team:
   pi:
     name: Federico Renda
 sponsors:
-  - Technology Innovation Institute
-collaborators:
-  - TII
+- Technology Innovation Institute
 images:
-  - src: /assets/images/research/marine-robotics/marine-fig5.png
+- src: /assets/images/research/marine-robotics/marine-fig2.jpg
 ---
 
-Inspired by biological school fishes, this project implements an artificial school of 30 hybrid underwater robots — 5 special fishes with enhanced sensors and communication, and 25 autonomous fishes with inter-robot communication and emergency recovery. A floating beacon collects data from the swarm, and a static seafloor robot resurfaces after operation to collect environmental data.
+The H-SURF programme studies cooperation among five bio-inspired robotic fish with different buoyancy and sensing roles, using acoustic and optical communication.

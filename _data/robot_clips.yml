@@ -1,0 +1,45 @@
+# Clips under "See our robots at work" on the Facilities page, shown in this order.
+# The first one is shown large. To add a clip, copy a block and change it.
+# video:  file in assets/video/ (MP4, under 5 MB, no sound needed)
+# poster: still picture shown before the clip plays
+# link:   page to open from the title (delete the line if there is none)
+
+- title: Making waves in the Marine Robotics Pool
+  text: Moving paddles along one side of the pool make waves like those at sea, so we can test marine robots in rough water before they leave the building.
+  video: /assets/video/wave-pool.mp4
+  poster: /assets/images/video/wave-pool.jpg
+  link: /facilities/#marine-robotics-pool
+
+- title: Robots at sea for MBZIRC
+  text: A robot boat carries an arm and drones to find a target vessel and pick up objects from its deck.
+  video: /assets/video/mbzirc-sea.mp4
+  poster: /assets/images/video/mbzirc-sea.jpg
+  link: /research/projects/mbzirc-maritime/
+
+- title: Checking corals up close
+  text: An underwater robot lights up a practice reef in our pool while its camera records each coral.
+  video: /assets/video/rov-coral.mp4
+  poster: /assets/images/video/rov-coral.jpg
+  link: /research/projects/coral-reef-inspection/
+
+- title: ZodiAq, the soft underwater drone
+  text: Twelve soft arms spin like the flagella of bacteria, so it can crawl over a reef without hard propellers.
+  video: /assets/video/zodiaq-reef.mp4
+  poster: /assets/images/research/soft-robotics/zodiaq-reef.jpg
+  link: /research/projects/zodiaq/
+
+- title: Sorting fruit by touch
+  text: A sensor in the gripper feels how firm each avocado is, and the robot puts it in the right basket.
+  video: /assets/video/fruit-sorting.mp4
+  poster: /assets/images/video/fruit-sorting.jpg
+
+- title: Stacking large cases in a tight space
+  text: The arm learned by trial and error in simulation how to move a long case without hitting anything. The clip is speeded up.
+  video: /assets/video/case-stacking.mp4
+  poster: /assets/images/video/case-stacking.jpg
+
+- title: Trident, a tool that swims and grasps
+  text: The same three soft arms push it through the water and close around an object to hold it.
+  video: /assets/video/trident.mp4
+  poster: /assets/images/research/soft-robotics/trident-swimming.jpg
+  link: /research/projects/trident/

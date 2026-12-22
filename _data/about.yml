@@ -1,0 +1,76 @@
+story:
+- KUCARS advances the science and engineering of autonomous robotic systems. We bring intelligent perception, learning and decision-making together with robot design and control, enabling robots to operate reliably, safely and adaptively in the physical world.
+- Faculty, research scientists, engineers and postgraduate researchers work side by side. Our laboratories connect software development with the design, integration and testing of physical robotic systems.
+- We work with industry, government and academic collaborators to define practical challenges, develop robotic capabilities and evaluate systems in laboratories and partner environments. Education, technical exchange and hands-on experimentation are central to this work.
+vision: To be a global leader in autonomous robotic systems and embodied artificial intelligence, advancing technologies that serve the UAE's strategic priorities.
+mission: To develop intelligent robotic systems through rigorous research, education and collaboration, build robotics expertise, and translate knowledge into useful technologies and intellectual property.
+objectives:
+- title: Advance robotics and physical AI
+  text: Develop the scientific foundations and engineering methods for intelligent robotic systems.
+- title: Build capable autonomous systems
+  text: Integrate sensing, computation and hardware, and evaluate their performance in realistic conditions.
+- title: Translate knowledge into use
+  text: Work with partners to develop technologies, intellectual property and practical solutions.
+- title: Develop people and partnerships
+  text: Train researchers and engineers and strengthen collaboration across academia, government and industry.
+timeline:
+- year: 2012
+  items:
+  - Khalifa University establishes its Robotics Institute.
+- year: 2017
+  items:
+  - KUCARS organises the first Mohamed Bin Zayed International Robotics Challenge (MBZIRC).
+- year: 2018
+  items:
+  - The institute is renamed the KU Center for Autonomous Robotic Systems.
+- year: 2020
+  items:
+  - KUCARS organises the second MBZIRC in Abu Dhabi.
+- year: 2021
+  items:
+  - Autonomous Vehicles Laboratories established.
+  - Driverless shuttle service begins on the Sas Al Nakhl campus, a first in the UAE.
+  - KUCARS teams place first and second at the Dubai World Challenge for Self-Driving Transport.
+- year: 2023
+  items:
+  - Third place in the MBZIRC Maritime Grand Challenge with the Fly Eagle team.
+  - Marine robotics laboratory and wave pool inaugurated.
+  - Marine robotics collaboration begins with Stanford University.
+  - Partnership signed with the International Fund for Houbara Conservation.
+- year: 2024
+  items:
+  - Agri-robotics Centre of Excellence agreed with Silal.
+  - Khalifa University hosts IROS 2024.
+  - KURA places second in the Kid-Size Humanoid League at RoboCup in the Netherlands.
+- year: 2025
+  items:
+  - RoboCup Asia-Pacific held in Abu Dhabi, with KU teams second and third.
+  - Fly Eagle places second in the Silver Race of the Abu Dhabi Autonomous Racing League (A2RL).
+startups:
+- name: TouchRIPE
+  text: A thumb-worn device that uses tactile sensing and embedded AI to check fruit firmness without damaging the fruit. Launched at GITEX Global 2025.
+  link: /research/projects/touchripe/
+- name: PollenMatic
+  text: A handheld device that pollinates greenhouse crops such as tomatoes and strawberries by controlled vibration. A joint start-up with Silal.
+  link: /research/projects/pollenmatic/
+- name: DroneLeaf
+  text: Flight software that lets drones learn and adapt in the air. Spun out of KUCARS and now leading innovation in autonomous flight.
+  link: https://www.droneleaf.io
+- name: Dexter Robotics
+  text: Modular robots that crawl and climb vertical surfaces for jobs such as painting and drilling. Started at KUCARS and incubated at the Khalifa Innovation Center.
+photos:
+- image: /assets/images/banners/about-marine.jpg
+  alt: Marine X unmanned surface vessel on the water
+- image: /assets/images/banners/about-vehicles.jpg
+  alt: Khalifa University self-driving shuttle in the vehicle laboratory
+- image: /assets/images/banners/about-agriculture.jpg
+  alt: Humanoid robot between tomato plants in a greenhouse
+- image: /assets/images/banners/about-drones.jpg
+  alt: Researcher preparing a multirotor drone
+doors:
+- title: Meet the people
+  url: /people/
+  image: /assets/images/banners/robocup-team-group.png
+- title: Visit the laboratories
+  url: /facilities/
+  image: /assets/images/facilities/marine-robotics-pool.jpg

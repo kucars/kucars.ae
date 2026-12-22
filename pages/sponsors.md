@@ -1,10 +1,13 @@
 ---
-title: Sponsors and Collaborations
-nav_label: Sponsors
+title: Partnerships and Collaboration
+nav_label: Partners
 permalink: /sponsors/
-intro: Partnerships connect KUCARS research with real-world data, field testing, infrastructure, and industry-led challenges.
+hero_image: /assets/images/headers/partners.jpg
+intro: Our partners bring practical challenges, operational knowledge and access to relevant environments.
 ---
 
-Robotics is an engine of the fourth industrial revolution with applications across virtually all industries. KUCARS has strong potential to extend partnerships with local and international institutions.
+Collaboration connects scientific expertise with the data, platforms and testing needed to evaluate robotic systems.
+
+{% include partner-logos.html headings=true %}
 
 {% include sponsors.html %}

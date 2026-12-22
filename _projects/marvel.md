@@ -1,28 +1,28 @@
 ---
 title: MARVEL
-theme: marine-robotics
-order: 1
-subtitle: "Maritime Advanced Robotics, Vision, Efficiency, and Learning"
-summary: "Underwater multi-robot autonomy with visual language models, multimodal AI, 3D mapping, coral and infrastructure monitoring, and adaptive power-aware operation."
+theme: embodied-ai-collaborative-robotics
+order: 11
+subtitle: Maritime Advanced Robotics, Vision, Efficiency, and Learning
+summary: Underwater robotic systems with vision, language and multimodal mapping for marine monitoring.
 team:
   pi:
     name: Jorge Dias
     role: Professor
     dept: Electrical Engineering
   co_investigators:
-    - name: Federico Renda
-      role: Associate Professor
-      dept: "Mechanical & Nuclear Engineering"
-    - name: Sajid Javed
-      role: Assistant Professor
-      dept: Computer Science
-    - name: Naoufel Werghi
-      role: Professor
-      dept: Computer Science
+  - name: Federico Renda
+    role: Associate Professor
+    dept: Mechanical & Nuclear Engineering
+  - name: Sajid Javed
+    role: Assistant Professor
+    dept: Computer Science
+  - name: Naoufel Werghi
+    role: Professor
+    dept: Computer Science
 sponsors:
-  - DSUF
+- DSUF
 images:
-  - src: /assets/images/research/marine-robotics/marine-fig1.jpg
+- src: /assets/images/research/marine-robotics/rov-coral-pool.jpg
 ---
 
 MARVEL integrates underwater multi-robot autonomous systems with visual language models and multimodal AI to enable wide-area monitoring in underwater environments. Collaboration among autonomous underwater vehicles enables assessment of water quality and environmental health, producing 3D mapping of physical and chemical environmental parameters.
