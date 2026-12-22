@@ -1,16 +1,21 @@
 <footer class="site-footer">
-  <div class="wrap site-footer__inner">
-    <div class="site-footer__brand">
-      <img class="site-footer__logo" src="{{ site.data.center.footer_logo | relative_url }}" alt="" width="36" height="36" aria-hidden="true">
-      <div>
-        <strong>{{ site.data.center.name }}</strong>
-        <p>AI-driven robotics research at Khalifa University, Abu Dhabi.</p>
-      </div>
+  <div class="wrap site-footer__in">
+    <div>
+      <img src="{{ site.data.center.footer_logo | relative_url }}" alt="{{ site.data.center.university_name }}" width="44" height="44">
+      <p class="site-footer__name">{{ site.data.center.name }}</p>
     </div>
-    <div class="site-footer__links">
-      {% for item in site.data.navigation %}
-        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
-      {% endfor %}
+    <div>
+      <h2>Address</h2>
+      <p>{{ site.data.center.address | join: '<br>' }}</p>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <p>{{ site.data.center.contact.name }}, {{ site.data.center.contact.role }}<br><a href="mailto:{{ site.data.center.contact.email }}">{{ site.data.center.contact.email }}</a></p>
+      <p><a href="{{ site.data.center.university_url }}">{{ site.data.center.university_name }} website</a></p>
+    </div>
+    <div>
+      <h2>Pages</h2>
+      <ul>{% for item in site.data.navigation %}<li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>{% endfor %}</ul>
     </div>
   </div>
 </footer>

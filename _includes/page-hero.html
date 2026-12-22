@@ -1,0 +1,8 @@
+<header class="hero-page{% unless include.image %} hero-page--plain{% endunless %}{% if include.style %} hero-page--{{ include.style }}{% endif %}">
+  {% if include.image %}<img class="hero-page__img" src="{{ include.image | relative_url }}" alt="">{% endif %}
+  <div class="wrap hero-page__text">
+    {% if include.parent %}<p class="crumb"><a href="{{ include.parent_url | relative_url }}">{{ include.parent }}</a></p>{% endif %}
+    <h1>{{ include.title }}</h1>
+    {% if include.intro %}<p>{{ include.intro }}</p>{% endif %}
+  </div>
+</header>

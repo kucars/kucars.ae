@@ -1,7 +1,7 @@
 ---
 title: KURA and RoboKUp
-theme: industrial-robotics
-order: 1
+theme: embodied-ai-collaborative-robotics
+order: 7
 subtitle: Robotics and Soccer as an Applied Autonomy Platform
 summary: "A robotics platform using soccer-inspired challenges to advance perception, planning, control, and cooperative autonomy."
 team:

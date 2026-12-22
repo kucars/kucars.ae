@@ -7,7 +7,7 @@
       <section class="content-block" id="{{ key }}">
         <div class="section-heading section-heading--inline">
           <h2>{{ group.title }}</h2>
-          <span>{{ group.people.size }} people</span>
+          <span>{{ group.people.size }} {% if group.people.size == 1 %}person{% else %}people{% endif %}</span>
         </div>
         <div class="person-grid {% if include.compact %}person-grid--compact{% endif %}">
           {% for person in group.people %}

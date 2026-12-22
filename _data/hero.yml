@@ -1,0 +1,9 @@
+- slug: computer-vision-intelligent-perception
+  image: /assets/images/banners/underwater.jpg
+- slug: autonomous-multi-robot-systems
+  image: /assets/images/banners/vehicles.jpg
+- slug: intelligent-industrial-field-robotics
+  image: /assets/images/banners/greenhouse-robot.jpg
+  active: true
+- slug: embodied-ai-collaborative-robotics
+  image: /assets/images/banners/humanoids.jpg

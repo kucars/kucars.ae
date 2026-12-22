@@ -1,6 +1,6 @@
 ---
-title: Marine Robotics and Vision
-layout: research-theme
-theme_slug: marine-robotics
+title: Intelligent Industrial and Field Robotics
+layout: redirect
 permalink: /research/marine-robotics/
+redirect_to: /research/intelligent-industrial-field-robotics/
 ---

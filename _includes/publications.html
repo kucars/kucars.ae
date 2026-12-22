@@ -1,33 +1,24 @@
-<section class="content-block">
-  <h2>Selected Publications</h2>
-  <div class="publication-list">
-    {% for publication in site.data.publications.publications %}
-      <article class="publication">
-        <div class="publication-meta">
-          <span>{{ publication.theme }}</span>
-          <strong>{{ publication.status }}</strong>
-        </div>
-        <p>{{ publication.citation }}</p>
-        {% if publication.doi %}
-          <a href="{{ publication.doi }}">DOI</a>
-        {% endif %}
-      </article>
-    {% endfor %}
-  </div>
-</section>
-
-<section class="content-block">
-  <h2>Selected Patents</h2>
-  <div class="publication-list">
-    {% for patent in site.data.publications.patents %}
-      <article class="publication">
-        <div class="publication-meta">
-          <span>{{ patent.year }}</span>
-          <strong>{{ patent.status }}</strong>
-        </div>
-        <p><strong>{{ patent.title }}</strong><br>{{ patent.authors }}</p>
-        <small>{{ patent.reference }}</small>
-      </article>
-    {% endfor %}
-  </div>
+{% assign d = site.data.publications %}
+{% assign years = d.publications | map: "year" | uniq | sort | reverse %}
+<div class="pubtools">
+  <label for="pubsearch">Search papers by title, author or journal</label>
+  <input id="pubsearch" type="search" autocomplete="off">
+  <p id="pubcount" role="status"></p>
+</div>
+<nav class="jump" aria-label="On this page">{% for y in years %}<a href="#y{{ y }}">{{ y }}</a>{% endfor %}<a href="#earlier">2018 to 2023</a><a href="#books">Books and chapters</a><a href="#patents">Patents</a><a href="#resources">Software, datasets and demonstrators</a></nav>
+{% for y in years %}{% assign yp = d.publications | where: "year", y %}
+<section class="pubs" id="y{{ y }}"><h2>{{ y }}</h2><ul>{% for p in yp %}<li>{{ p.citation }}{% if p.doi %} <a href="{{ p.doi }}">DOI</a>{% elsif p.link %} <a href="{{ p.link }}">View paper</a>{% endif %}</li>{% endfor %}</ul></section>
+{% endfor %}
+<div id="earlier">
+<p class="note">Papers from 2018 to 2023 are grouped by reporting period, as listed in the KUCARS annual records.</p>
+{% assign periods = d.earlier | map: "period" | uniq %}
+{% for y in periods %}{% assign yp = d.earlier | where: "period", y %}
+<section class="pubs"><h2>{{ y }}</h2><details><summary>Show {{ yp.size }} papers</summary><ul>{% for p in yp %}<li>{{ p.citation }}{% if p.link %} <a href="{{ p.link }}">View paper</a>{% endif %}</li>{% endfor %}</ul></details></section>
+{% endfor %}
+</div>
+<section class="pubs" id="books"><h2>Books and chapters</h2><ul>{% for p in d.books %}<li>{{ p.citation }}{% if p.link %} <a href="{{ p.link }}">DOI</a>{% endif %}</li>{% endfor %}</ul></section>
+<section class="pubs" id="patents"><h2>Patents</h2><ul>{% for p in d.patents %}<li><strong>{{ p.title }}</strong><br>{{ p.authors }}<br>{{ p.status }}, {{ p.year }}. <a href="{{ p.link }}">{{ p.reference }}</a></li>{% endfor %}</ul></section>
+<section id="resources"><h2>Software, datasets and demonstrators</h2>
+{% assign groups = d.resources | map: "group" | uniq %}
+{% for g in groups %}{% assign gi = d.resources | where: "group", g %}<h3>{{ g }}</h3><ul class="rows">{% for r in gi %}<li>{% if r.link %}<a href="{{ r.link }}">{{ r.title }}</a>{% else %}<strong>{{ r.title }}</strong>{% endif %}<span>{{ r.description }}</span></li>{% endfor %}</ul>{% endfor %}
 </section>

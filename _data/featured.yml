@@ -1,0 +1,24 @@
+- title: Marine X
+  text: An unmanned surface vessel that finds and follows a target boat using its cameras.
+  image: /assets/images/research/marine-robotics/marine-x-usv.jpg
+  url: /research/projects/marine-x/
+- title: TouchRIPE
+  text: A thumb-worn sensor that tells a grower how firm a fruit is, without picking it.
+  image: /assets/images/research/industrial-robotics/touchripe.jpg
+  url: /research/projects/touchripe/
+- title: Coral reef monitoring
+  text: Robotic surveys that turn underwater images into maps of bleaching.
+  image: /assets/images/research/marine-robotics/rov-coral-pool.jpg
+  url: /research/projects/coral-reef-inspection/
+- title: HuBot
+  text: A Houbara-inspired robot for studying bird behaviour with conservation partners.
+  image: /assets/images/research/industrial-robotics/hubot-houbara.jpg
+  url: /research/projects/hubot-houbara/
+- title: ZodiAq
+  text: A soft underwater drone that swims and crawls on twelve flexible arms.
+  image: /assets/images/research/soft-robotics/zodiaq-swimming.jpg
+  url: /research/projects/zodiaq/
+- title: KURA humanoid football
+  text: Fully autonomous humanoids that see, balance and play as a team.
+  image: /assets/images/news/kura-football.jpg
+  url: /research/competitions/

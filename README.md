@@ -3,7 +3,7 @@
 Jekyll site for the KU Center for Autonomous Robotic Systems.
 
 **Live site:** [https://kucars.ae](https://kucars.ae)  
-**Repository:** [github.com/kucars/kucars.github.io](https://github.com/kucars/kucars.github.io)
+**Repository:** [github.com/kucars/kucars.ae](https://github.com/kucars/kucars.ae)
 
 ## How the site is organized
 
@@ -18,6 +18,8 @@ Jekyll site for the KU Center for Autonomous Robotic Systems.
 | CSS, JS, images | `assets/` |
 
 Structured content (people, publications, facilities, sponsors, themes) lives in YAML so it is easy to edit without touching HTML.
+
+**Keep content and formatting apart.** Words, names, links and photos belong in `_data/`, `pages/`, `_news/` and `_projects/`. HTML and CSS belong in `_layouts/`, `_includes/` and `assets/css/`. An ordinary content update should never change a file in those last three.
 
 ## Run locally
 
@@ -36,11 +38,34 @@ JEKYLL_ENV=production bundle exec jekyll serve
 
 ## Publish changes
 
-1. Edit the relevant file(s) below.
-2. Commit and push to `main`.
-3. GitHub Actions builds and deploys automatically (see `.github/workflows/jekyll.yml`).
+Anything that reaches `main` goes live within a few minutes. Work on a branch so someone can check it first.
 
-Check deployment status under **Actions** in the repository.
+**Small edits, in the browser**
+
+1. On GitHub, open the file and click the pencil.
+2. Make the change and click **Commit changes**.
+3. Choose **Create a new branch** and open a pull request.
+4. Once it is approved, click **Merge**.
+
+To add a photo, open its folder and choose **Add file**, then **Upload files**.
+
+**Bigger edits, on your computer**
+
+```bash
+git checkout main && git pull
+git checkout -b short-name-of-change
+# edit, then check with: bundle exec jekyll serve
+git add -A && git commit -m "What changed"
+git push -u origin short-name-of-change
+```
+
+Then open a pull request into `main`.
+
+**After merging:** wait for a green tick under **Actions**, then check https://kucars.ae. If the build fails, the previous site stays online.
+
+**To undo a change:** open the merged pull request, click **Revert**, and merge the new pull request.
+
+**In `.yml` files,** copy an existing entry and keep its spacing exactly. Use spaces, never tabs. Put quotes around text that contains a colon.
 
 ---
 
@@ -61,11 +86,17 @@ faculty:
       photo: /assets/images/people/example.jpg   # optional
 ```
 
-**Groups used on the People page:** `leadership`, `faculty`, `researchers`, `students`, `alumni`, `advisory_committee`
+**Groups shown on the People page:** `leadership`, `faculty`, `researchers`, `students`, `alumni`
 
-**To add someone:** append an entry under the right group in `_data/people.yml`.
+**To add someone:** add an entry to the right group. People with a `photo` appear as portraits. Researchers, students and alumni without one appear in the list of names below. Every faculty member needs a photo.
 
-**To add a new group:** create a new top-level key in `people.yml`, then add its key to `people_groups` in `pages/people.md` and to the `{% include people-list.html %}` call on that page.
+**When someone leaves:** move their entry to `alumni`, or delete it. Leave their papers in `publications.yml`.
+
+**Photos:** square, at least 480 x 480 pixels, in `assets/images/people/`, named like `first-last.jpg`.
+
+**If the director changes:** update `leadership` in `people.yml`, and `contact` in `_data/center.yml`, which fills the footer and the Contact page.
+
+**To add a new group:** add it to `people.yml`, then add a section for it in `_layouts/people.html`.
 
 Fields:
 
@@ -91,7 +122,7 @@ Each project is one Markdown file. The filename becomes the URL slug:
 ```yaml
 ---
 title: MSAP
-theme: autonomous-vehicles
+theme: autonomous-multi-robot-systems
 order: 1
 subtitle: Short project tagline
 summary: One-line description shown in project listings.
@@ -118,10 +149,11 @@ Body text below the front matter is the full project description (Markdown).
 
 **`theme` must match a theme slug** in `_data/research/themes.yml`:
 
-- `autonomous-vehicles`
-- `aerial-robotics`
-- `marine-robotics`
-- `industrial-robotics`
+- `computer-vision-intelligent-perception`
+- `autonomous-multi-robot-systems`
+- `intelligent-industrial-field-robotics`
+- `embodied-ai-collaborative-robotics`
+
 
 **`order`** controls sort order within a theme (lower numbers first).
 
@@ -137,10 +169,10 @@ Theme landing pages with extra content are in **`pages/research/<slug>.md`**, fo
 
 ```yaml
 ---
-title: Autonomous Vehicles Lab
+title: Autonomous and Multi-Robot Systems
 layout: research-theme
-theme_slug: autonomous-vehicles
-permalink: /research/autonomous-vehicles/
+theme_slug: autonomous-multi-robot-systems
+permalink: /research/autonomous-multi-robot-systems/
 ---
 ```
 
@@ -214,12 +246,36 @@ Add new items at the top of the relevant list to show them first (or reorder as 
 - name: Lab display name
   location: Room code or building
   theme: Theme 1 Lab
-  research_theme: autonomous-vehicles
+  research_theme: autonomous-multi-robot-systems
   description: Short lab description.
   image: /assets/images/facilities/example.png
 ```
 
 `research_theme` links the card to `/research/<slug>/`. The facilities grid is rendered by `_includes/facilities.html` on `pages/facilities.md`.
+
+---
+
+## Add a picture or clip inside a page
+
+In any page, project or news file, on a line of its own:
+
+```liquid
+{% include figure.html src="/assets/images/news/example.jpg" alt="What the picture shows" caption="Caption text" %}
+{% include clip.html video="/assets/video/example.mp4" poster="/assets/images/video/example.jpg" %}
+```
+
+---
+
+## Update the robot clips on the Facilities page
+
+**File:** `_data/robot_clips.yml`
+
+1. Prepare a short clip: 5 to 12 seconds, MP4 (H.264), 1280 x 720, under 5 MB.
+2. Save one still from it as a JPG with the same name.
+3. Upload the clip to `assets/video/` and the still to `assets/images/video/`.
+4. In `_data/robot_clips.yml`, copy a block and change the title, text and file names.
+
+Clips appear in the order they are listed, and the first is shown large. The rest sit three to a row, so 7 or 10 clips fill the page neatly.
 
 ---
 
@@ -234,7 +290,7 @@ Add new items at the top of the relevant list to show them first (or reorder as 
 ```yaml
 themes:
   - title: Theme 1
-    research_theme: autonomous-vehicles
+    research_theme: autonomous-multi-robot-systems
     partners:
       - name: Partner Organization
         summary: Short description of the collaboration.
@@ -248,8 +304,17 @@ themes:
 |---------|------|
 | Center name, logos, home metrics, teasers | `_data/center.yml` |
 | Main navigation | `_data/navigation.yml` |
-| Home hero banner rotation | `_data/banners.yml` + images in `assets/images/banners/` |
+| Home hero images, one per theme | `_data/hero.yml` + images in `assets/images/banners/` |
+| Home featured projects | `_data/featured.yml` |
+| Partner logos | `_data/partner_logos.yml` |
+| Media coverage | `_data/media.yml` |
+| About page story, vision, mission, timeline | `_data/about.yml` |
 | About page intro | `pages/about.md` |
+| About page photos | `photos` and `doors` in `_data/about.yml` |
+| Facilities page cover photos | `_data/facilities_cover.yml` |
+| Facilities strip on the home page | `home_facilities` in `_data/center.yml` |
+| Footer and Contact page details | `address` and `contact` in `_data/center.yml` |
+| Numbers on the home page (faculty, students) | `facts` in `_data/center.yml`; update when people change |
 | Collaborators list | `_data/research/collaborators.yml` |
 
 **Logos** live in `assets/images/` (`ku-logo.png`, `ku-wordmark.png`, etc.). Paths are referenced from `center.yml`.
@@ -325,7 +390,7 @@ Review imported output before committing — manual edits in `_projects/` and `_
 | Site not updating after push | GitHub **Actions** tab — workflow must succeed |
 | Broken styles on live site | `_config.yml` `url` / `baseurl`; rebuild via push to `main` |
 | New project not listed | `theme` slug matches `themes.yml`; `order` field set |
-| Person not on People page | Entry is under correct group in `people.yml` and group is listed in `pages/people.md` |
+| Person not on People page | Entry is under the correct group in `people.yml`, with the same spacing as its neighbours |
 | Image missing | Path starts with `/assets/...` and file exists in `assets/images/` |
 
 For local build errors, run `bundle install` and `bundle exec jekyll build` to see the full error message.

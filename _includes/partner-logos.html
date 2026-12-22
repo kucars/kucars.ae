@@ -1,0 +1,4 @@
+{% for group in site.data.partner_logos %}
+<h2>{{ group.title }}</h2>
+<div class="logos logos--full">{% for p in group.partners %}<div>{% if p.logo %}<img src="{{ p.logo | relative_url }}" alt="{{ p.name }}" loading="lazy">{% else %}<span>{{ p.name }}</span>{% endif %}</div>{% endfor %}</div>
+{% endfor %}

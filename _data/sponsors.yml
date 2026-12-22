@@ -1,49 +1,64 @@
 approach:
-  - Technical collaboration with industry partners to develop project objectives and requirements.
-  - Access to resources and test data needed to tailor projects to industry needs.
-  - Field testing in real-world settings to validate developed systems.
-  - Proposal development around user-driven challenges defined by industry partners.
+- 'Define the challenge: agree the problem, requirements and measures of success.'
+- 'Develop together: combine technical expertise with relevant data, platforms and facilities.'
+- 'Evaluate in context: plan laboratory evaluation and partner-enabled trials.'
+- 'Plan the next stage: review results and agree the scope for further development.'
 themes:
-  - title: Theme 1
-    research_theme: autonomous-vehicles
-    partners:
-      - name: Integrated Transport Center Abu Dhabi
-        summary: Collaboration through the KUCARS AV Lab and a proof-of-concept demonstration for L4 autonomy passenger mobility.
-      - name: Beijing Institute of Technology
-        summary: Team Fly Eagle participation in A2RL (Abu Dhabi Autonomous Racing League).
-      - name: Skoltech
-        summary: Collaboration on autonomous racing and robotics.
-  - title: Theme 2
-    research_theme: aerial-robotics
-    partners:
-      - name: Emirates Nuclear Energy Corporation
-        summary: UAV research for nuclear infrastructure inspection, subject to regulatory approvals.
-      - name: Abu Dhabi Police
-        summary: UAV concepts for crowd and traffic monitoring.
-      - name: UAE National Centre of Meteorology
-        summary: Drone testing and development for cloud seeding.
-      - name: Technology Innovation Institute
-        summary: Sponsored work on rover navigation solutions for the lunar surface.
-  - title: Theme 3
-    research_theme: marine-robotics
-    partners:
-      - name: Technology Innovation Institute
-        summary: Ongoing sponsored partnership on underwater swarm robotics.
-      - name: Stanford University
-        summary: Sponsored collaboration on marine robotics for sustainable ocean ecosystems.
-      - name: Beijing Institute of Technology
-        summary: Port security robotics collaboration and MBZIRC Team Fly Eagle participation.
-  - title: Theme 4
-    research_theme: industrial-robotics
-    partners:
-      - name: Silal
-        summary: Collaboration opportunities around desert agriculture and robotic farming.
-      - name: Strata
-        summary: Collaboration opportunities in manufacturing, inspection, and industrial robotics.
-external_sponsors:
-  - Strata
-  - Mubadala
-  - EMAAR
-  - RTA
-  - Earth
-  - PAL Robotics
+- title: Computer Vision and Intelligent Perception
+  research_theme: computer-vision-intelligent-perception
+  partners:
+  - name: Terry Fox Foundation
+    summary: Support for early cancer-detection research in the wider AI portfolio.
+  - name: International Fund for Houbara Conservation
+    summary: Camera-trap datasets and AI for species and intruder detection.
+- title: Autonomous and Multi-Robot Systems
+  research_theme: autonomous-multi-robot-systems
+  partners:
+  - name: Integrated Transport Centre, Abu Dhabi
+    summary: Autonomous vehicle laboratory collaboration and passenger-mobility demonstration.
+  - name: Beijing Institute of Technology
+    summary: Joint Fly Eagle team across MBZIRC maritime autonomy and A2RL autonomous racing.
+  - name: Skoltech
+    summary: Collaboration on autonomous racing and robotics.
+  - name: University of Belgrade
+    summary: 'HARBOT: hierarchical reasoning and compliant manipulation for legged and vehicle platforms.'
+  - name: National Center of Meteorology
+    summary: UAV cloud measurement and seeding, including the eVTOL demonstrator shown at UMEX 2026.
+- title: Intelligent Industrial and Field Robotics
+  research_theme: intelligent-industrial-field-robotics
+  partners:
+  - name: Silal
+    summary: 'Joint Centre of Excellence in agri-robotics: crop sensing, robotic handling and shared greenhouse research environments.'
+  - name: ADAFSA
+    summary: Fruit detection, grasping and handling for rail-based greenhouse harvesting.
+  - name: ASPIRE
+    summary: VRI indoor-farming research, and the MBZIRC and A2RL competition programmes.
+  - name: Emirates Nuclear Energy Corporation
+    summary: Robotic coral-reef and marine environmental monitoring.
+  - name: International Fund for Houbara Conservation
+    summary: HuBot behavioural research with Houbara.
+  - name: Reneco
+    summary: Field and captive study design for Houbara robotic interaction.
+  - name: Stanford University
+    summary: 'Ocean intervention: compliant underwater arms, torque control and operator feedback.'
+  - name: University of Tokyo
+    summary: Mangrove and coral monitoring with baseline environmental observations.
+  - name: Chalmers University of Technology
+    summary: 'User-defined sixth finger: wearable grasp assistance.'
+- title: Embodied AI and Collaborative Robotics
+  research_theme: embodied-ai-collaborative-robotics
+  partners:
+  - name: Dubai Future Foundation / Dubai Future Labs
+    summary: Maritime monitoring with integrated surface and underwater platforms.
+  - name: Technology Innovation Institute
+    summary: 'H-SURF: bio-inspired robotic fish for cooperative underwater observation.'
+  - name: Office of Naval Research Global
+    summary: 'Artificial Feather Stars: compliant structures for underwater locomotion and manipulation.'
+  - name: Qatar University
+    summary: Visual and haptic methods for remote robot operation.
+  - name: University of Edinburgh
+    summary: Biomimetic jet propulsion for steerable soft underwater thrust.
+  - name: Strata / Mubadala
+    summary: Manufacturing and rehabilitation robotics through ARIC.
+  - name: Intel and NYU
+    summary: Neuromorphic computing for robotic perception and motor control.

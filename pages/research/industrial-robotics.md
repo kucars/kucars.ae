@@ -1,6 +1,6 @@
 ---
-title: Industrial Robotics and Manipulators
-layout: research-theme
-theme_slug: industrial-robotics
+title: Intelligent Industrial and Field Robotics
+layout: redirect
 permalink: /research/industrial-robotics/
+redirect_to: /research/intelligent-industrial-field-robotics/
 ---

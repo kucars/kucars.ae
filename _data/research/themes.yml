@@ -1,43 +1,50 @@
-- slug: autonomous-vehicles
-  title: Autonomous Vehicles
-  short_title: AVLab
+- slug: computer-vision-intelligent-perception
+  title: Computer Vision and Intelligent Perception
+  short_title: Theme 1
   order: 1
   theme_number: 1
-  description: "Autonomous vehicle research for safe operation, smart urban ecosystems, passenger-centered mobility, V2X-enabled perception, and rigorous decision making under uncertainty."
-  focus_title: Research Focus
-  focus_intro: "We study safe autonomy under realistic uncertainty and deployment constraints, combining formal methods and real-world validation for safety-critical systems."
-  focus_areas:
-    - title: Decision-making
-      description: Formal analysis of autonomous decision pipelines, including failure modes, safety guarantees, and verification under uncertainty.
-    - title: Multi-agent coordination
-      description: Coordination and information sharing under uncertainty, including communication constraints and trust assumptions.
-    - title: Risk-bounded planning
-      description: Planning and control methods that explicitly encode risk, enabling safety guarantees rather than empirical tuning.
-  hero_image: /assets/images/research/autonomous-vehicles/avlab-msap-hero.png
-
-- slug: aerial-robotics
-  title: Aerial Robotics
-  short_title: UAV Systems
+  description: Turning images and sensor data into reliable understanding, for robots, medical imaging, security screening and environmental observation.
+  lead: Prof. Naoufel Werghi
+  members:
+  - Dr. Hasan Al Marzouqi
+  - Dr. Dwarikanath Mahapatra
+  - Prof. Laurent Najman
+  hero_image: /assets/images/banners/underwater.jpg
+- slug: autonomous-multi-robot-systems
+  title: Autonomous and Multi-Robot Systems
+  short_title: Theme 2
   order: 2
   theme_number: 2
-  description: "UAV research for surveillance, inspection, sense-and-avoid, GPS-denied navigation, and operations in critical infrastructure and extreme environments."
-  questions: []
-  hero_image: /assets/images/research/aerial-robotics/aerial-robotics-hero.png
-
-- slug: marine-robotics
-  title: Marine Robotics and Vision
-  short_title: VSAP Lab
+  description: Control, state estimation, planning and coordination for ground, aerial and underwater vehicles.
+  lead: Prof. Igor Boiko
+  members:
+  - Dr. Abdulhadi Shoufan
+  - Prof. Mahmoud Meribout
+  - Dr. Mohammad Alsharman
+  - Dr. Rafic Ajaj
+  - Dr. Khaled Al-Wahedi
+  hero_image: /assets/images/banners/vehicles.jpg
+- slug: intelligent-industrial-field-robotics
+  title: Intelligent Industrial and Field Robotics
+  short_title: Theme 3
   order: 3
   theme_number: 3
-  description: "Marine robotics research integrates underwater swarms, computer vision, multimodal AI, mapping, and monitoring for maritime safety and sustainability."
-  questions: []
-  hero_image: /assets/images/research/marine-robotics/marine-lab-hero.jpg
-
-- slug: industrial-robotics
-  title: Industrial Robotics and Manipulators
-  short_title: Manipulation
+  description: Robots and AI for farms, seas, ports and industrial sites, with compliant hands and wearable devices that assist people.
+  lead: Dr. Irfan Hussain
+  members:
+  - Prof. Bashar El-Khasawneh
+  - Prof. Paschalis Sofotasios
+  - Dr. Jose Ilton De Oliveira Filho
+  hero_image: /assets/images/banners/greenhouse-robot.jpg
+- slug: embodied-ai-collaborative-robotics
+  title: Embodied AI and Collaborative Robotics
+  short_title: Theme 4
   order: 4
   theme_number: 4
-  description: "Robotic manipulation research covers industrial robotics, compliant mechanisms, greenhouse automation, and embodied intelligence for physical interaction."
-  questions: []
-  hero_image: /assets/images/research/industrial-robotics/industrial-robotics-hero.png
+  description: 'The robot''s body and how it senses and interacts: soft robots, humanoids, marine perception, remote touch and neuromorphic computing.'
+  lead: Dr. Federico Renda
+  members:
+  - Prof. Jorge Dias
+  - Dr. Hamad Karki
+  - Dr. Reyad El-Khazali
+  hero_image: /assets/images/banners/humanoids.jpg

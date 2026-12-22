@@ -1,36 +1,72 @@
-- name: Marine Robotics
+- name: Marine Robotics Pool
   location: D00058
-  theme: Theme 3 Lab
-  research_theme: marine-robotics
-  description: Marine Studies and Research Lab with wave generation, flow current, and controlled underwater testing for autonomous marine systems.
-  image: /assets/images/research/marine-robotics/marine-lab-hero.jpg
-- name: Autonomous Vehicles Lab
-  location: B02033 Main Campus and KU SAN Campus Wind Tunnel Building 
-  theme: Theme 1 Lab
-  research_theme: autonomous-vehicles
-  description: Autonomous vehicle platforms for campus mobility and integrated autonomy experiments.
-  image: /assets/images/research/autonomous-vehicles/avlab-msap-hero.png
-- name: Computer Vision
-  location: L03029
-  theme: Theme 3 Lab
-  research_theme: marine-robotics
-  description: Vision and perception research supporting robotic autonomy and inspection.
-  image: /assets/images/facilities/computer-vision.png
-- name: Aerial Robotics
-  location: Outdoor area and C00060 indoor lab
-  theme: Theme 2 Lab
-  research_theme: aerial-robotics
-  description: UAV experimentation, testing, and validation for aerial autonomy.
-  image: /assets/images/research/aerial-robotics/aerial-robotics-hero.png
-- name: Lab Manufacturing Robotics
-  location: ARIC Labs
-  theme: Theme 4 Lab
-  research_theme: industrial-robotics
-  description: Manufacturing robotics environment for industrial automation and manipulation.
-  image: /assets/images/facilities/lab-manufacturing-robotics.png
-- name: Industrial Robotics
-  location: L010129
-  theme: Theme 4 Lab
-  research_theme: industrial-robotics
-  description: Industrial robotics laboratory for robotic manipulation and applied automation.
-  image: /assets/images/research/industrial-robotics/industrial-robotics-hero.png
+  theme: Marine robotics
+  research_theme: intelligent-industrial-field-robotics
+  description: A 12.5 × 8 × 2.1 m pool with wave and current generation and underwater motion capture, for repeatable in-water testing of sensing, propulsion and control before open-water trials.
+  image: /assets/images/facilities/marine-robotics-pool.jpg
+- name: Marine Robotics Lab
+  location: C00059
+  theme: Marine robotics
+  research_theme: intelligent-industrial-field-robotics
+  description: Workspace for assembling, integrating and preparing underwater and marine robotic platforms before in-water evaluation.
+  image: /assets/images/facilities/marine-robotics-lab.jpg
+- name: Indoor Drone Testing Lab
+  location: C00060
+  theme: Aerial robotics
+  research_theme: autonomous-multi-robot-systems
+  description: Controlled flight experiments with motion-capture tracking, supporting tests of perception, obstacle avoidance and coordinated flight.
+  image: /assets/images/facilities/indoor-drone-testing-lab.jpg
+- name: Outdoor Drone Testing Area
+  location: KU Main Campus exterior
+  theme: Aerial robotics
+  research_theme: autonomous-multi-robot-systems
+  description: Netted outdoor enclosure for UAV integration, manual flight and autonomous flight experiments.
+  image: /assets/images/facilities/outdoor-drone-testing-area.jpg
+- name: Autonomous Vehicles Lab (A)
+  location: B02033
+  theme: Autonomous vehicles
+  research_theme: autonomous-multi-robot-systems
+  description: Simulation, data analysis and hardware-in-the-loop testing for perception, sensor fusion, localisation and planning.
+  image: /assets/images/facilities/autonomous-vehicles-lab-a.jpg
+- name: Autonomous Vehicles Lab (B)
+  location: M20 A
+  theme: Autonomous vehicles
+  research_theme: autonomous-multi-robot-systems
+  description: Sensor installation, calibration, onboard computing and integration of autonomous driving systems on physical vehicles.
+  image: /assets/images/facilities/autonomous-vehicles-lab-b.jpg
+- name: Robot Grasping and Manipulation Lab
+  location: L01029
+  theme: Manipulation
+  research_theme: embodied-ai-collaborative-robotics
+  description: Robotic arms, end-effectors, perception and control for experiments in dexterous and soft manipulation, motion planning and adaptive control.
+  image: /assets/images/facilities/grasping-manipulation-lab.jpg
+- name: Agri-Robotics Lab
+  location: L01020
+  theme: Agriculture
+  research_theme: intelligent-industrial-field-robotics
+  description: On-campus design, integration and testing of robots for crop monitoring and interaction, with plant sensing and agricultural AI.
+  image: /assets/images/facilities/agri-robotics-lab.jpg
+- name: KU–Silal Agri-Robotics Lab
+  location: AIRES–SILAL, external partner facility
+  theme: Agriculture
+  research_theme: intelligent-industrial-field-robotics
+  description: A partner-based environment for crop monitoring, sensing and automation, connecting university expertise with agricultural practice.
+  image: /assets/images/facilities/ku-silal-agri-robotics-lab.jpg
+- name: Humanoids Lab
+  location: R03032
+  theme: Humanoids
+  research_theme: embodied-ai-collaborative-robotics
+  description: Assembly, calibration and testing of humanoid robots, including robot soccer, embodied AI experiments and competition preparation.
+  image: /assets/images/facilities/humanoids-lab.jpg
+- name: SPARK Arena
+  location: KU Main Campus
+  theme: Humanoids
+  research_theme: embodied-ai-collaborative-robotics
+  description: Open arena on the main campus for humanoid robot testing and demonstrations.
+  image: /assets/images/facilities/spark-arena.jpg
+- name: Computer Vision and Machine Intelligence Lab
+  location: R00017
+  theme: Perception
+  research_theme: computer-vision-intelligent-perception
+  description: Computing and experimentation for 2D and 3D scene understanding, pattern recognition and learning systems, from medical imagery to security screening and industrial inspection.
+  image: /assets/images/facilities/computer-vision-machine-intelligence-lab.jpg

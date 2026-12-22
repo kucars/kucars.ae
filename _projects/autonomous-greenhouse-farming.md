@@ -1,18 +1,18 @@
 ---
 title: Autonomous Greenhouse Farming
-theme: industrial-robotics
-order: 2
+theme: intelligent-industrial-field-robotics
+order: 8
 subtitle: Agri Robotics for Greenhouse Farming
-summary: "Autonomous manipulation, crop monitoring, and visual servoing for agricultural systems in controlled and desert environments."
+summary: Crop observation, visual guidance and robotic manipulation for greenhouse tasks.
 team:
   pi:
-    name: Lakmal Seneviratne
+    name: Irfan Hussain
   co_investigators:
-    - name: Irfan Hussain
+  - name: Lakmal Seneviratne
 sponsors:
-  - Khalifa University
+- Khalifa University
 images:
-  - src: /assets/images/research/industrial-robotics/the4-fig2.png
+- src: /assets/images/research/industrial-robotics/the4-fig2.png
 ---
 
 This theme investigates AI-driven mobile grasping and manipulation for agriculture. Robotics can revolutionize agriculture through planting, inspection, harvesting, and weeding, with advances in AI enabling deployment in unstructured environments for agriculture, conservation, and space exploration.

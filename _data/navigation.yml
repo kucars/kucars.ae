@@ -4,7 +4,7 @@
   url: /people/
 - title: Research
   url: /research/
-- title: Sponsors
+- title: Partners
   url: /sponsors/
 - title: Facilities
   url: /facilities/
@@ -12,3 +12,5 @@
   url: /publications/
 - title: News
   url: /news/
+- title: Contact
+  url: /contact/

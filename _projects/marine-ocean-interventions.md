@@ -1,7 +1,7 @@
 ---
 title: Marine Robotics for Ocean Interventions
-theme: marine-robotics
-order: 4
+theme: embodied-ai-collaborative-robotics
+order: 6
 subtitle: Underwater Mobile Manipulation for Maintenance and Repair
 summary: Compliant underwater arms and multimodal perception for semi-autonomous rope manipulation and knotting.
 team:
@@ -14,7 +14,7 @@ sponsors:
 collaborators:
   - Stanford University
 images:
-  - src: /assets/images/research/marine-robotics/marine-fig4.jpg
+  - src: /assets/images/research/marine-robotics/marine-fig1.jpg
 ---
 
 Constructing, maintaining, and repairing offshore facilities is challenging, requiring specialized vessels and human divers. This project investigates underwater mobile manipulators for maintenance and repair tasks, focusing on compliance and torque control, novel compliant underwater arms, and multimodal underwater perception systems.

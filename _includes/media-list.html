@@ -1,0 +1,2 @@
+<h2>In the media</h2>
+<ul class="rows">{% for m in site.data.media %}<li><span>{{ m.outlet }}, {{ m.year }}</span><a href="{{ m.link }}">{{ m.title }}</a></li>{% endfor %}</ul>
